@@ -6,32 +6,234 @@ METHOD:PUBLISH
 X-WR-CALNAME:Fyrisbiografen
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:5995f14aa595be431e89cdb4bfd4afc7@fyrisbio-calendar
-SUMMARY:Chopin - en sonat i Paris
-DTSTAMP:20261201T075844Z
-DTSTART:20261201T140000Z
-DESCRIPTION:Polen\, Frankrike\, SpanienPolen\, Frankrike...🔍 2025 27 nov 20
-	26 113 min Drama Från 11 år Maywin Media Franska Svenska Paris\, 1835. Fry
-	deryk Chopin är 25 år och Europas mest omtalade pianist och tonsättare. Ti
-	llsammans med bästa vännen Franz Liszt erövrar han de parisiska salongerna
-	\, uppträder inför kungligheter och blir sin tids stora musikidol. Men med
-	an berömmelsen växer får Chopin veta att han lider av tuberkulos. När han 
-	inser att hans dagar är räknade väljer han inte att dra sig undan\, utan a
-	tt älska\, festa\, komponera nya mästerverk och leva intensivare än någons
-	in. Ett storslaget kostymdrama om geniet bakom några av musikhistoriens me
-	st älskade verk. Originaltitel Land Produktionsår Premiär Längd Genre Ålde
-	rsgräns Distributör Språk Textning Chopin\, Chopin! Polen\, Frankrike\, Sp
-	anienPolen\, Frankrike...🔍 2025 27 nov 2026 113 min Drama Från 11 år Maywi
-	n Media Franska Svenska
-URL:https://fyrisbiografen.se/chopin-en-sonat-i-paris
-LOCATION:Fyrisbiografen\, Salong 1
-DURATION:PT113M
+UID:5f072014008aced305a0e582c5ce3df7@fyrisbio-calendar
+SUMMARY:A Talent for Murder
+DTSTAMP:20261202T093527Z
+DTSTART:20261202T120000Z
+DESCRIPTION:Den unge författaragenten Edward (Alden Ehrenreich) sänds till 
+	de schweiziska alperna av sitt förlag i New York. Uppdraget är att övertal
+	a den tillbakadragna\, kedjerökande och vasstungade deckardrottningen Patr
+	icia Highsmith (Helen Mirren) att skriva en sista del i sin berömda bokser
+	ie om Tom Ripley. Det som börjar som ett enkelt affärsförslag utvecklas sn
+	abbt till en farlig katt-och-råtta-lek. Highsmith avvisar erbjudandet\, om
+	 inte Edward bevisar vad han går för genom att komma på det perfekta morde
+	t. A Talent For Murder är en stilfull\, intrikat thriller av Anton Corbijn
+	 (Control\, A Most Wanted Man).\n\nMedverkande: Helen Mirren\, Alden Ehren
+	reich\, och Olivia Cooke . Land Produktionsår Premiär Längd Genre Distribu
+	tör Språk Textning USA 2026 13 nov 2026 106 min Thriller Scanbox Engelska 
+	Svenska
+URL:https://fyrisbiografen.se/a-talent-for-murder
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT106M
 END:VEVENT
 BEGIN:VEVENT
-UID:505f2cbbb8ffd2407ffeab44777ffef0@fyrisbio-calendar
+UID:3516774e5da46490fe874c0103b984b4@fyrisbio-calendar
+SUMMARY:You Can See Everything
+DTSTAMP:20261202T093527Z
+DTSTART:20261202T130000Z
+DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
+	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
+	eam för att dokumentera varje steg hon tar. Det som börjar som ett intimt 
+	porträtt av en gåtfull dömd bedragare blir en omtumlande treårig färd ner 
+	i avgrunden. De gränstänjande regissörerna Nathan Fielder och Lance Oppenh
+	eim har gjort en av årets mest omtalade filmer\, YOU CAN SEE EVERYTHING. -
+	-- Fler visningar tillkommer! --- Land Produktionsår Premiär Längd Genre S
+	pråk Textning USA 2026 21 nov 2026 174 min Dokumentär Engelska Svenska
+URL:https://fyrisbiografen.se/you-can-see-everything-
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT174M
+END:VEVENT
+BEGIN:VEVENT
+UID:eb23d16b34db4293c6c43bab05e87316@fyrisbio-calendar
+SUMMARY:Woman and Child
+DTSTAMP:20261202T093527Z
+DTSTART:20261202T141500Z
+DESCRIPTION:Eva Dottelonde...🔍 Persiska Svenska Mahnaz\, en 40-årig sjukskö
+	terska och änka\, balanserar vardagslivets utmaningar tillsammans med sina
+	 två barn. Hon förbereder sig för äktenskap med Hamid\, en charmig men man
+	ipulativ ambulansförare som kräver att hennes barn döljs för hans konserva
+	tiva familj. När sonen Aliyar blir avstängd från skolan och en tragisk oly
+	cka inträffar\, omvandlas Mahnaz sorg till ett rasande sökande efter rättv
+	isa. Hon konfronterar systemfel och patriarkala strukturer som sålt henne 
+	som en vara i äktenskapsmarknaden\, vilket leder henne till en våldsam kam
+	p där hon vägrar att tystna.\n\nMedverkande: Parinaz Izadyar\, Payman Maad
+	i\, Soha Niasti\, Sinan Mohebi\, Hassan Pourshirazi\, och Fereshteh Sadre 
+	Orafaiy. Land Produktionsår Premiär Längd Genre Distributör Producent Språ
+	k Textning Iran 2025 27 nov 2026 131 min Drama TriArt Eva Dottelonde...🔍 P
+	ersiska Svenska
+URL:https://fyrisbiografen.se/woman-and-child
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT131M
+END:VEVENT
+BEGIN:VEVENT
+UID:265a67cba79b6d6035619eb7cbfaa4d5@fyrisbio-calendar
+SUMMARY:Sense and Sensibility
+DTSTAMP:20261202T093527Z
+DTSTART:20261202T163000Z
+DESCRIPTION:Från Focus Features och Working Title kommer en oemotståndlig n
+	y tolkning av Jane Austens ikoniska Sense and Sensibility. En charmig\, kv
+	ick och djupt relaterbar berättelse om kärlek och systerskap\, med Daisy E
+	dgar-Jones och Esmé Creed-Miles i huvudrollerna.\n\nMedverkande: Daisy Edg
+	ar-Jones\, Esmé Creed-Miles\, Bodhi Rae Breathnach\, George MacKay\, Caitr
+	íona Balfe\, och Herbert Nordrum. Land Produktionsår Premiär Längd Genre S
+	pråk Textning Storbritannien 2026 30 okt 2026 131 min Drama Engelska Svens
+	ka
+URL:https://fyrisbiografen.se/sense-and-sensibility
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT131M
+END:VEVENT
+BEGIN:VEVENT
+UID:5c1a1961009c63c655382be6c1017d8a@fyrisbio-calendar
+SUMMARY:Sjung för mig Arja!
+DTSTAMP:20261202T093527Z
+DTSTART:20261202T165000Z
+DESCRIPTION:Välkommen på smygpremiär av Sjung för mig Arja! den 12 november
+	 kl. 16:00! Vi är glada och stolta över att gästas av ingen mindre än Arja
+	 Saijonmaa själv\, som samtalar med moderatorn Gro Hansen efter filmen. Sj
+	ung för mig Arja! är ett nära porträtt av den legendariska sångerskan och 
+	människorättskämpen Arja Saijonmaa. Hon berättar personligt om sin livslån
+	ga vänskap med den grekiske kompositören och frihetskämpen Mikis Theodorak
+	is\, och hur denna format hennes konstnärskap och politiska kamp. Med sång
+	en som vapen blev Arja en kompromisslös röst för fred och demokrati och i 
+	filmen får vi genom privata hemmavideor och unika arkivbilder följa hennes
+	 väg från barndomens Finland till de stora internationella scenerna. Sveri
+	gepremiär 13 november. Smygpremiären av Sjung för mig\, Arja! den 12 novem
+	ber 16:00 följs av ett samtal med Arja Saijonmaa. Moderator: Gro Hansen.\n
+	\nMedverkande: Arja Saijonmaa\, och Mikos Theodorakis. Originaltitel Land 
+	Produktionsår Premiär Längd Genre Distributör Språk Textning Laula minulle
+	 Arja! Finland\, Sverige 2026 13 nov 2026 95 min Dokumentär Lucky Dogs Fin
+	ska Svenska
+URL:https://fyrisbiografen.se/sjung-for-mig-arja
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT95M
+END:VEVENT
+BEGIN:VEVENT
+UID:25f2c88e3f11accb955b24aa01b4748e@fyrisbio-calendar
+SUMMARY:Arkipelag (Eng. text)
+DTSTAMP:20261202T093527Z
+DTSTART:20261202T190000Z
+DESCRIPTION:English subtitles\n\nIntense drama meets dark humour as Alex Sc
+	hulman makes his directorial debut with Arkipelag (international title: Ad
+	ult Supervision)\, starring Gustaf Skarsgård\, Fares Fares and Linus Wahlg
+	ren as three fathers who accompany their daughters on a school trip to hel
+	l. Stranded with a rowdy group of teenagers on an idyllic island in the St
+	ockholm archipelago\, they are confronted with traumatic memories of their
+	 own teenage years. Just like the youngsters\, they soon find themselves h
+	aving to navigate the fine line between play and dangerous power struggles
+	\, and between victim and perpetrator. Arkipelag is Sweden’s official subm
+	ission for this year’s Academy Awards.\n\nMedverkande: Fares Fares\, Gusta
+	f Skarsgård\, och Linus Wahlgren. Originaltitel Land Produktionsår Premiär
+	 Längd Genre Åldersgräns Distributör Språk Textning Arkipelag Sverige 2026
+	 9 okt 2026 107 min Dramathriller Från 15 år Scanbox Svenska Engelska
+URL:https://fyrisbiografen.se/arkipelag-eng-text
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT107M
+END:VEVENT
+BEGIN:VEVENT
+UID:28ec9f6583f19af722c1ad2e69683831@fyrisbio-calendar
+SUMMARY:Wild Horse Nine
+DTSTAMP:20261202T093527Z
+DTSTART:20261202T191500Z
+DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
+	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
+	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
+	 (spelade av Sam Rockwell och John Malkovich) på ett farligt uppdrag från 
+	Santiago till Påsköarna.\n\nMedverkande: Sam Rockwell\, John Malkovich\, P
+	arker Posey\, Steve Buscemi\, och Tom Waits. Land Produktionsår Premiär Lä
+	ngd Genre Distributör Språk Textning USA 2026 20 nov 2026 118 min Drama\, 
+	thriller\, komedi Walt Disney Engelska Svenska
+URL:https://fyrisbiografen.se/wild-horse-nine
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT118M
+END:VEVENT
+BEGIN:VEVENT
+UID:5ddf3efde77724b065350fb14d8b6bdb@fyrisbio-calendar
+SUMMARY:Arne Goes to Space
+DTSTAMP:20261202T093527Z
+DTSTART:20261203T114500Z
+DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
+	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
+	tomjording kraschlandar bakom vedboden vänds tillvaron upp och ned - Stefa
+	n vill inte ha någon snyltande rymdgubbe under sitt tak\, medan Arne välko
+	mnar den meterhöga figuren och döper honom till Roland. När Arnes hälsa sv
+	iktar tvingas Stefan hantera både sin nya inneboende och insikten att live
+	t kanske aldrig blir detsamma. Arne Goes to Space är en varm komedi som åt
+	erförenar Lassgård och Jähkel för första gången sedan Jägarna. Filmen hade
+	 världspremiär i tävlingssektionen Discovery vid Toronto International Fil
+	m Festival i september.\n\nMedverkande: Lennart Jähkel\, Rolf Lassgård\, M
+	argareta Pettersson\, Kiran Shah\, och Mikael Segerström. Originaltitel La
+	nd Produktionsår Premiär Längd Genre Distributör Producent Språk Textning 
+	Arne Goes to Space Sverige 2026 20 nov 2026 100 min Komedi NonStop Anette 
+	Brantin Svenska Svenska
+URL:https://fyrisbiografen.se/arne-goes-to-space
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT100M
+END:VEVENT
+BEGIN:VEVENT
+UID:ae7d8e3fb9218323c28284d173c1fb16@fyrisbio-calendar
+SUMMARY:Kärlek över Tanger
+DTSTAMP:20261202T093527Z
+DTSTART:20261203T120000Z
+DESCRIPTION:Kort tid kvar\n\nEn sensuell och hjärtevärmande feelgood\, som 
+	slår fast att ålderdom är allt annat än att säga adjö till bångstyrighet\,
+	 livslust\, drömmar och het passion - vinnare av publikpriset på Göteborg 
+	Filmfestival! Maryam Touzani följer upp succén Den blå kaftanen med den le
+	gendariska Carmen Maura i huvudrollen som den livsbejakande María Ángeles.
+	 Hon älskar sitt liv på Calle Malaga i Tangers färgstarka spanska kvarter 
+	men när dottern bestämmer sig för att sälja hennes lägenhet iscensätter ho
+	n en hemlig plan - som innefattar sprit\, spel och dobbel\, och återköp av
+	 de möbler som dottern sålt. Och på köpet får hon en kittlande överrasknin
+	g.\n\nMedverkande: Carmen Maura\, Marta Etura\, Ahmed Boulane\, María Alfo
+	nsa Rosso\, och Miguel Garcés. Originaltitel Land Produktionsår Premiär Lä
+	ngd Genre Distributör Språk Textning Calle Malaga Marocko\, Spanien 2025 9
+	 okt 2026 116 min Drama Folkets Bio Arabiska\, spanska Svenska
+URL:https://fyrisbiografen.se/karlek-over-tanger
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT116M
+END:VEVENT
+BEGIN:VEVENT
+UID:16c3608766857d34898fe7f415f92749@fyrisbio-calendar
+SUMMARY:Wild Horse Nine
+DTSTAMP:20261202T093527Z
+DTSTART:20261203T140000Z
+DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
+	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
+	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
+	 (spelade av Sam Rockwell och John Malkovich) på ett farligt uppdrag från 
+	Santiago till Påsköarna.\n\nMedverkande: Sam Rockwell\, John Malkovich\, P
+	arker Posey\, Steve Buscemi\, och Tom Waits. Land Produktionsår Premiär Lä
+	ngd Genre Distributör Språk Textning USA 2026 20 nov 2026 118 min Drama\, 
+	thriller\, komedi Walt Disney Engelska Svenska
+URL:https://fyrisbiografen.se/wild-horse-nine
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT118M
+END:VEVENT
+BEGIN:VEVENT
+UID:d44cf5bb2f370d2eb286eaebba074128@fyrisbio-calendar
+SUMMARY:En sorglig och vacker värld
+DTSTAMP:20261202T093527Z
+DTSTART:20261203T142000Z
+DESCRIPTION:Kort tid kvar\n\nNujum al'amal w al'alamNujum al'amal...🔍 Liban
+	on 2025 6 nov 2026 109 min Drama Folkets Bio Arabiska Svenska En episk kär
+	lekshistoria om Nino och Yasmina i ett Beirut märkt av tiden. Födda på sam
+	ma dag verkar Nino och Yasmina vara ämnade för varandra. Under tre decenni
+	er av passion\, hjärtesorg och hopp sätts deras starka band på prov. Men n
+	är världen runt dem riskerar att falla samman måste de bestämma om de våga
+	r bygga ett liv tillsammans i Libanon eller lämna det land de älskar. En s
+	aga där kärlek och humor blir den sista formen av motståndskraft.\n\nMedve
+	rkande: Mounia Akl\, Hasan Akil\, Julia Kassar\, Camille Salameh\, Tino Ka
+	ram\, och Nadyn Chalhoub. Originaltitel Land Produktionsår Premiär Längd G
+	enre Distributör Språk Textning Nujum al'amal w al'alamNujum al'amal...🔍 L
+	ibanon 2025 6 nov 2026 109 min Drama Folkets Bio Arabiska Svenska
+URL:https://fyrisbiografen.se/en-sorglig-och-vacker-varld
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT109M
+END:VEVENT
+BEGIN:VEVENT
+UID:0ddf4af329029a68476e7ab1164cc9b2@fyrisbio-calendar
 SUMMARY:Det finns inga bra karlar
-DTSTAMP:20261201T075844Z
-DTSTART:20261201T141000Z
+DTSTAMP:20261202T093527Z
+DTSTART:20261203T163000Z
 DESCRIPTION:Naru är en 30 år gammal kamerakvinna i Kabul strax före taliban
 	ernas offensiv 2021. Hon lever separerad från sin otrogne make men vågar i
 	nte ansöka om skilsmässa av rädsla för att förlora vårdnaden om sin unge s
@@ -47,34 +249,117 @@ DESCRIPTION:Naru är en 30 år gammal kamerakvinna i Kabul strax före taliban
 	titel Land Produktionsår Premiär Längd Genre Distributör Språk Textning Ka
 	bul Jan Afghanistan 2026 27 nov 2026 103 min Drama Edge Dari Svenska
 URL:https://fyrisbiografen.se/det-finns-inga-bra-karlar
-LOCATION:Fyrisbiografen\, Salong 2
+LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT103M
 END:VEVENT
 BEGIN:VEVENT
-UID:8349d09e21d34d52ee44118e3a793d69@fyrisbio-calendar
-SUMMARY:Forastera
-DTSTAMP:20261201T075844Z
-DTSTART:20261201T163000Z
-DESCRIPTION:Kort tid kvar\n\nUnder ett sommarlov på Mallorca förändras Cata
-	s tillvaro abrupt när hennes älskade mormor plötsligt dör. Medan familjen 
-	försöker hantera förlusten dras Cata allt djupare in i minnet av mormodern
-	. När hon börjar bära hennes kläder och efterlikna hennes sätt suddas grän
-	serna mellan det förflutna och nuet ut. Det som först framstår som ett osk
-	yldigt sätt att bearbeta sorgen utvecklas till ett märkligt och nästan öve
-	rnaturligt identitetsspel. Med originalmusik av Anna von Hausswolff och Fi
-	lip Leyman samt en specialskriven låt av Tove Lo.\n\nMedverkande: Zoe Stei
-	n\, Lluís Homar\, Nonni Ardal\, Núria Prims\, och Martina García. Land Pro
-	duktionsår Premiär Längd Genre Distributör Språk Textning Spanien\, Sverig
-	e 2025 20 nov 2026 97 min Drama Folkets Bio Katalanska\, spanska Svenska
-URL:https://fyrisbiografen.se/forastera
+UID:1a323233f3299ae4f0c798d238269ad7@fyrisbio-calendar
+SUMMARY:Chopin - en sonat i Paris
+DTSTAMP:20261202T093527Z
+DTSTART:20261203T164000Z
+DESCRIPTION:Polen\, Frankrike\, SpanienPolen\, Frankrike...🔍 2025 27 nov 20
+	26 113 min Drama Från 11 år Maywin Media Franska Svenska Paris\, 1835. Fry
+	deryk Chopin är 25 år och Europas mest omtalade pianist och tonsättare. Ti
+	llsammans med bästa vännen Franz Liszt erövrar han de parisiska salongerna
+	\, uppträder inför kungligheter och blir sin tids stora musikidol. Men med
+	an berömmelsen växer får Chopin veta att han lider av tuberkulos. När han 
+	inser att hans dagar är räknade väljer han inte att dra sig undan\, utan a
+	tt älska\, festa\, komponera nya mästerverk och leva intensivare än någons
+	in. Ett storslaget kostymdrama om geniet bakom några av musikhistoriens me
+	st älskade verk. Originaltitel Land Produktionsår Premiär Längd Genre Ålde
+	rsgräns Distributör Språk Textning Chopin\, Chopin! Polen\, Frankrike\, Sp
+	anienPolen\, Frankrike...🔍 2025 27 nov 2026 113 min Drama Från 11 år Maywi
+	n Media Franska Svenska
+URL:https://fyrisbiografen.se/chopin-en-sonat-i-paris
 LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT97M
+DURATION:PT113M
 END:VEVENT
 BEGIN:VEVENT
-UID:558fa846de197c00d40201c408a8faf8@fyrisbio-calendar
+UID:2bb90e42fccccb6c3ee84ad3db8ecb29@fyrisbio-calendar
+SUMMARY:You Can See Everything
+DTSTAMP:20261202T093527Z
+DTSTART:20261203T184500Z
+DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
+	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
+	eam för att dokumentera varje steg hon tar. Det som börjar som ett intimt 
+	porträtt av en gåtfull dömd bedragare blir en omtumlande treårig färd ner 
+	i avgrunden. De gränstänjande regissörerna Nathan Fielder och Lance Oppenh
+	eim har gjort en av årets mest omtalade filmer\, YOU CAN SEE EVERYTHING. -
+	-- Fler visningar tillkommer! --- Land Produktionsår Premiär Längd Genre S
+	pråk Textning USA 2026 21 nov 2026 174 min Dokumentär Engelska Svenska
+URL:https://fyrisbiografen.se/you-can-see-everything-
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT174M
+END:VEVENT
+BEGIN:VEVENT
+UID:21e46225a054c8ba21fa8f04334e265e@fyrisbio-calendar
+SUMMARY:Woman and Child
+DTSTAMP:20261202T093527Z
+DTSTART:20261203T190000Z
+DESCRIPTION:Eva Dottelonde...🔍 Persiska Svenska Mahnaz\, en 40-årig sjukskö
+	terska och änka\, balanserar vardagslivets utmaningar tillsammans med sina
+	 två barn. Hon förbereder sig för äktenskap med Hamid\, en charmig men man
+	ipulativ ambulansförare som kräver att hennes barn döljs för hans konserva
+	tiva familj. När sonen Aliyar blir avstängd från skolan och en tragisk oly
+	cka inträffar\, omvandlas Mahnaz sorg till ett rasande sökande efter rättv
+	isa. Hon konfronterar systemfel och patriarkala strukturer som sålt henne 
+	som en vara i äktenskapsmarknaden\, vilket leder henne till en våldsam kam
+	p där hon vägrar att tystna.\n\nMedverkande: Parinaz Izadyar\, Payman Maad
+	i\, Soha Niasti\, Sinan Mohebi\, Hassan Pourshirazi\, och Fereshteh Sadre 
+	Orafaiy. Land Produktionsår Premiär Längd Genre Distributör Producent Språ
+	k Textning Iran 2025 27 nov 2026 131 min Drama TriArt Eva Dottelonde...🔍 P
+	ersiska Svenska
+URL:https://fyrisbiografen.se/woman-and-child
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT131M
+END:VEVENT
+BEGIN:VEVENT
+UID:eff3f216bd13bb4c608d06ec40e5fe04@fyrisbio-calendar
+SUMMARY:Arne Goes to Space
+DTSTAMP:20261202T093527Z
+DTSTART:20261204T141500Z
+DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
+	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
+	tomjording kraschlandar bakom vedboden vänds tillvaron upp och ned - Stefa
+	n vill inte ha någon snyltande rymdgubbe under sitt tak\, medan Arne välko
+	mnar den meterhöga figuren och döper honom till Roland. När Arnes hälsa sv
+	iktar tvingas Stefan hantera både sin nya inneboende och insikten att live
+	t kanske aldrig blir detsamma. Arne Goes to Space är en varm komedi som åt
+	erförenar Lassgård och Jähkel för första gången sedan Jägarna. Filmen hade
+	 världspremiär i tävlingssektionen Discovery vid Toronto International Fil
+	m Festival i september.\n\nMedverkande: Lennart Jähkel\, Rolf Lassgård\, M
+	argareta Pettersson\, Kiran Shah\, och Mikael Segerström. Originaltitel La
+	nd Produktionsår Premiär Längd Genre Distributör Producent Språk Textning 
+	Arne Goes to Space Sverige 2026 20 nov 2026 100 min Komedi NonStop Anette 
+	Brantin Svenska Svenska
+URL:https://fyrisbiografen.se/arne-goes-to-space
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT100M
+END:VEVENT
+BEGIN:VEVENT
+UID:04ee53fa7efd5ce0e2eec7ae4679f6a7@fyrisbio-calendar
+SUMMARY:Arkipelag
+DTSTAMP:20261202T093527Z
+DTSTART:20261204T143000Z
+DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
+	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
+	r tre pappor som följer med sina döttrar på en skolresa till helvetet. Str
+	andsatta med en stökig högstadieklass på en idyllisk skärgårdsö påminns de
+	 om egna tonårstrauman. Precis som ungdomarna tvingas de snart också inse 
+	hur svårt det är att dra gränsen mellan lek och farlig maktkamp\, och att 
+	skilja offer från förövare.\n\nMedverkande: Gustaf Skarsgård\, Fares Fares
+	\, och Linus Wahlgren. Land Produktionsår Premiär Längd Genre Distributör 
+	Språk Textning Sverige 2026 9 okt 2026 107 min Drama Scanbox Svenska Svens
+	ka
+URL:https://fyrisbiografen.se/arkipelag
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT107M
+END:VEVENT
+BEGIN:VEVENT
+UID:5668e7af02ee0d4d18a646bb58c14daf@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261201T075844Z
-DTSTART:20261201T164000Z
+DTSTAMP:20261202T093527Z
+DTSTART:20261204T163000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
 	I stället för att bli förkrossad blir Andrev exalterad över de möjligheter
@@ -102,58 +387,45 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT108M
 END:VEVENT
 BEGIN:VEVENT
-UID:228eeef2b53eb90255a7920d6ae54987@fyrisbio-calendar
-SUMMARY:De Gaulle: Frihetens röst
-DTSTAMP:20261201T075844Z
-DTSTART:20261201T184000Z
-DESCRIPTION:La Bataille De Gaulle : J'écris ton nomLa Bataille De...🔍 Frank
-	rike 2026 30 okt 2026 157 min Historiskt drama Franska Svenska Vi följer g
-	eneral de Gaulle från Frankrikes kollaps 1940 till befrielsen av Paris 194
-	4. Medan han kämpar för att ena Frankrike och säkra stöd från de allierade
-	 rasar kriget både på slagfältet och i den franska motståndsrörelsen som s
-	ätter sina liv på spel i kampen mot ockupationsmakten. Samtidigt följer vi
-	 de unga motståndskämparna Fernand och Livia\, vars kärlek växer mitt unde
-	r det brinnande kriget. De Gaulles stormiga relation med Winston Churchill
-	 och resten av den allierade ledningen leder också till politiska maktkamp
-	er och sammandrabbningar. DE GAULLE: FRIHETENS RÖST är en storslagen histo
-	risk berättelse om motstånd\, kärlek\, politisk makt och kampen för Frankr
-	ikes frihet. Detta är den andra av två filmer om Charles de Gaulle\, den f
-	örsta\, DE GAULLE: MOTSTÅNDETS PRIS hade premiär på Fyrisbiografen den 14 
-	augusti.\n\nMedverkande: Simon Abkarian\, Simon Russell Beale\, Janis Aher
-	n\, och Amy Alexander. Originaltitel Land Produktionsår Premiär Längd Genr
-	e Språk Textning La Bataille De Gaulle : J'écris ton nomLa Bataille De...🔍
-	 Frankrike 2026 30 okt 2026 157 min Historiskt drama Franska Svenska
-URL:https://fyrisbiografen.se/de-gaulle--frihetens-rost
+UID:331a054d3847ddb4b234803be97943f2@fyrisbio-calendar
+SUMMARY:The Christophers
+DTSTAMP:20261202T093527Z
+DTSTART:20261204T164500Z
+DESCRIPTION:Premiär\n\nLaurie tar jobb som assistent till den världsberömda
+	 konstnären Julian Sklar\, som var en stjärna inom Londons popkonst på 60-
+	 och 70-talet. Vad Julian inte vet är att Laurie är ditskickad av hans två
+	 giriga vuxna barn för att färdigställa hans gamla ofullbordade målningar.
+	 Ian McKellen gör en oförglömlig roll som excentrisk konstnär i Steven Sod
+	erberghs mörkt komiska men varma kritikerfavorit.\n\nMedverkande: Michaela
+	 Coel\, och Ian McKellen. Land Produktionsår Premiär Längd Genre Distribut
+	ör Språk Textning Storbritannien 2025 4 dec 2026 100 min Dramakomedi NonSt
+	op Engelska Svenska
+URL:https://fyrisbiografen.se/the-christophers
 LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT157M
+DURATION:PT100M
 END:VEVENT
 BEGIN:VEVENT
-UID:e80e2873208f37f27b25ced0a235abab@fyrisbio-calendar
-SUMMARY:Paper Tiger
-DTSTAMP:20261201T075844Z
-DTSTART:20261201T190000Z
-DESCRIPTION:I 1980-talets New York försöker ingenjören Irwin och hans fru H
-	ester (Miles Teller och Scarlett Johansson) klara vardagen med tonårssöner
-	na Scott och Ben trots skral ekonomi. När Irwins bror\, den före detta pol
-	isen Gary (Adam Driver)\, en kväll kommer på besök presenterar han en plan
-	 för att få fram snabba pengar. Gary behöver Irwins expertis för att start
-	a ett företag som ska hantera logistiken kring en välbehövlig kanalrensnin
-	g i stan. Att man måste hantera en grupp ryska affärsmän känns inte som nå
-	got problem\, tills bröderna plötsligt är involverade med den ryska maffia
-	n och svävar i livsfara. James Gray har skrivit och regisserat den hyllade
-	 thrillern Paper Tiger\, som visades inom tävlan på filmfestivalen i Canne
-	s.\n\nMedverkande: Adam Driver\, Miles Teller\, och Scarlett Johansson. La
-	nd Produktionsår Premiär Längd Genre Distributör Språk Textning USA\, Ital
-	ien\, Brasilien 2025 27 nov 2026 115 min Thriller Scanbox Engelska Svenska
-URL:https://fyrisbiografen.se/paper-tiger
+UID:4ca09f3cc6046159b1698b7986e59c8a@fyrisbio-calendar
+SUMMARY:Wild Horse Nine
+DTSTAMP:20261202T093527Z
+DTSTART:20261204T185000Z
+DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
+	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
+	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
+	 (spelade av Sam Rockwell och John Malkovich) på ett farligt uppdrag från 
+	Santiago till Påsköarna.\n\nMedverkande: Sam Rockwell\, John Malkovich\, P
+	arker Posey\, Steve Buscemi\, och Tom Waits. Land Produktionsår Premiär Lä
+	ngd Genre Distributör Språk Textning USA 2026 20 nov 2026 118 min Drama\, 
+	thriller\, komedi Walt Disney Engelska Svenska
+URL:https://fyrisbiografen.se/wild-horse-nine
 LOCATION:Fyrisbiografen\, Salong 1
-DURATION:PT115M
+DURATION:PT118M
 END:VEVENT
 BEGIN:VEVENT
-UID:5f072014008aced305a0e582c5ce3df7@fyrisbio-calendar
+UID:069f8575c4e13345848efedb4a543af1@fyrisbio-calendar
 SUMMARY:A Talent for Murder
-DTSTAMP:20261201T075844Z
-DTSTART:20261202T120000Z
+DTSTAMP:20261202T093527Z
+DTSTART:20261204T190000Z
 DESCRIPTION:Den unge författaragenten Edward (Alden Ehrenreich) sänds till 
 	de schweiziska alperna av sitt förlag i New York. Uppdraget är att övertal
 	a den tillbakadragna\, kedjerökande och vasstungade deckardrottningen Patr
@@ -171,49 +443,84 @@ LOCATION:Fyrisbiografen\, Salong 2
 DURATION:PT106M
 END:VEVENT
 BEGIN:VEVENT
-UID:3516774e5da46490fe874c0103b984b4@fyrisbio-calendar
-SUMMARY:You Can See Everything
-DTSTAMP:20261201T075844Z
-DTSTART:20261202T130000Z
-DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
-	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
-	eam för att dokumentera varje steg hon tar. Det som börjar som ett intimt 
-	porträtt av en gåtfull dömd bedragare blir en omtumlande treårig färd ner 
-	i avgrunden. De gränstänjande regissörerna Nathan Fielder och Lance Oppenh
-	eim har gjort en av årets mest omtalade filmer\, YOU CAN SEE EVERYTHING. -
-	-- Fler visningar tillkommer! --- Land Produktionsår Premiär Längd Genre S
-	pråk Textning USA 2026 21 nov 2026 174 min Dokumentär Engelska Svenska
-URL:https://fyrisbiografen.se/you-can-see-everything-
-LOCATION:Fyrisbiografen\, Salong 1
-DURATION:PT174M
-END:VEVENT
-BEGIN:VEVENT
-UID:eb23d16b34db4293c6c43bab05e87316@fyrisbio-calendar
-SUMMARY:Woman and Child
-DTSTAMP:20261201T075844Z
-DTSTART:20261202T141500Z
-DESCRIPTION:Eva Dottelonde...🔍 Persiska Svenska Mahnaz\, en 40-årig sjukskö
-	terska och änka\, balanserar vardagslivets utmaningar tillsammans med sina
-	 två barn. Hon förbereder sig för äktenskap med Hamid\, en charmig men man
-	ipulativ ambulansförare som kräver att hennes barn döljs för hans konserva
-	tiva familj. När sonen Aliyar blir avstängd från skolan och en tragisk oly
-	cka inträffar\, omvandlas Mahnaz sorg till ett rasande sökande efter rättv
-	isa. Hon konfronterar systemfel och patriarkala strukturer som sålt henne 
-	som en vara i äktenskapsmarknaden\, vilket leder henne till en våldsam kam
-	p där hon vägrar att tystna.\n\nMedverkande: Parinaz Izadyar\, Payman Maad
-	i\, Soha Niasti\, Sinan Mohebi\, Hassan Pourshirazi\, och Fereshteh Sadre 
-	Orafaiy. Land Produktionsår Premiär Längd Genre Distributör Producent Språ
-	k Textning Iran 2025 27 nov 2026 131 min Drama TriArt Eva Dottelonde...🔍 P
-	ersiska Svenska
-URL:https://fyrisbiografen.se/woman-and-child
+UID:5eda8dc12f87d222f16ec1724c100429@fyrisbio-calendar
+SUMMARY:Liten och stor
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T120000Z
+DESCRIPTION:Kort tid kvar\n\nBrasilien\, Tyskland\, Frankrike\, KroatienBra
+	silien\, Tyskland...🔍 2025 2 okt 2026 32 min Kortfilmspaket Barntillåten F
+	rån ca 3 år Inget talspråk Ej angivet Ett kortfilmspaket med fyra fina små
+	 filmer om att vara liten\, men också stor. Filmerna kommer från Brasilien
+	\, Tyskland\, Kroatien och Frankrike och riktar sig till barn i åldern 3-6
+	 år. Filmerna är utan talat språk. One Little Big Day (Um Pequeno Grande D
+	ia) Brasilien\, 2025 / Regi: Nara Aragão\, Renata Roberta / 12 min Nina du
+	schar\, äter frukost\, skräms av en hund och spelar på sin flöjt. En till 
+	synes helt vanlig dag? Absolut inte! Idag ska Nina börja skolan och följs 
+	dit av sin mormor och en liten fågel. Full Nest Tyskland / Kroatien\, 2025
+	 / Regi: Elena Walf / 5 min Den tjuvaktiga ekorren har fyllt sitt bo med s
+	å många saker att han själv inte får plats. När skogens små djur söker sky
+	dd från regnovädret ser han sin chans att hjälpa till. The Little One and 
+	the Giant (Le Petit et Le Géant) Frankrike / Brasilien\, 2025 / Regi: Isab
+	ela Costa / 9 min I en öde värld utan växtlighet letar en liten gnagare ef
+	ter livstecken. En dag upptäcker han ett hus täckt av blommor och möter en
+	 minst sagt oväntad varelse. En spännande och stämningsfull animation. The
+	 Motherless Egg Tyskland / Kroatien\, 2025 / Regi: Elena Walf Lenas hund h
+	ittar ett ägg i sin matskål. Orolig över att det inte ska kunna kläckas ut
+	an en ruvande höna ger han sig ut på jakt efter en lämplig kandidat. Origi
+	naltitel Land Produktionsår Premiär Längd Genre Åldersgräns Rek. ålder Spr
+	åk Textning Liten och stor Brasilien\, Tyskland\, Frankrike\, KroatienBras
+	ilien\, Tyskland...🔍 2025 2 okt 2026 32 min Kortfilmspaket Barntillåten Fr
+	ån ca 3 år Inget talspråk Ej angivet
+URL:https://fyrisbiografen.se/liten-och-stor
 LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT131M
+DURATION:PT32M
 END:VEVENT
 BEGIN:VEVENT
-UID:265a67cba79b6d6035619eb7cbfaa4d5@fyrisbio-calendar
+UID:87fb6ad34dc2f744fafc6dbc99f6717a@fyrisbio-calendar
+SUMMARY:Jakten på Jultomten
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T122000Z
+DESCRIPTION:Williams föräldrar jobbar jämt och har inte riktigt tid för sit
+	t barn. Istället ger de honom allt han pekar på. När William inte kan komm
+	a på någonting att önska sig i julklapp så önskar han sig självaste jultom
+	ten - och sagt och gjort så anlitar hans pappa en berömd jägare... Julens 
+	magi är hotad men som tur är blir den jämnåriga Alice varse vad som pågår\
+	, och nu måste barnen försöka stoppa jägaren och ställa allt till rätta. J
+	akten på jultomten är en charmig\, spännande och fantasieggande berättelse
+	 om julens magi och det som faktiskt är viktigare än paket. Passar barn i 
+	åldrarna ca. 4-8 år. Originaltitel Land Produktionsår Premiär Längd Genre 
+	Åldersgräns Distributör Språk Textning Opération Père Noël Frankrike 2026 
+	27 nov 2026 35 min Animerad barnfilm Barntillåten Smorgasbord Svenska (dub
+	bat) Ej angivet
+URL:https://fyrisbiografen.se/jakten-pa-jultomten
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT35M
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fc2a061b77d0dd210aeeb309d0da4c@fyrisbio-calendar
+SUMMARY:Forastera
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T130000Z
+DESCRIPTION:Sista visningen\n\nUnder ett sommarlov på Mallorca förändras Ca
+	tas tillvaro abrupt när hennes älskade mormor plötsligt dör. Medan familje
+	n försöker hantera förlusten dras Cata allt djupare in i minnet av mormode
+	rn. När hon börjar bära hennes kläder och efterlikna hennes sätt suddas gr
+	änserna mellan det förflutna och nuet ut. Det som först framstår som ett o
+	skyldigt sätt att bearbeta sorgen utvecklas till ett märkligt och nästan ö
+	vernaturligt identitetsspel. Med originalmusik av Anna von Hausswolff och 
+	Filip Leyman samt en specialskriven låt av Tove Lo.\n\nMedverkande: Zoe St
+	ein\, Lluís Homar\, Nonni Ardal\, Núria Prims\, och Martina García. Land P
+	roduktionsår Premiär Längd Genre Distributör Språk Textning Spanien\, Sver
+	ige 2025 20 nov 2026 97 min Drama Folkets Bio Katalanska\, spanska Svenska
+URL:https://fyrisbiografen.se/forastera
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT97M
+END:VEVENT
+BEGIN:VEVENT
+UID:b51fbb9ea3512904c9ac025348afbedc@fyrisbio-calendar
 SUMMARY:Sense and Sensibility
-DTSTAMP:20261201T075844Z
-DTSTART:20261202T163000Z
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T132000Z
 DESCRIPTION:Från Focus Features och Working Title kommer en oemotståndlig n
 	y tolkning av Jane Austens ikoniska Sense and Sensibility. En charmig\, kv
 	ick och djupt relaterbar berättelse om kärlek och systerskap\, med Daisy E
@@ -227,180 +534,10 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT131M
 END:VEVENT
 BEGIN:VEVENT
-UID:5c1a1961009c63c655382be6c1017d8a@fyrisbio-calendar
-SUMMARY:Sjung för mig Arja!
-DTSTAMP:20261201T075844Z
-DTSTART:20261202T165000Z
-DESCRIPTION:Välkommen på smygpremiär av Sjung för mig Arja! den 12 november
-	 kl. 16:00! Vi är glada och stolta över att gästas av ingen mindre än Arja
-	 Saijonmaa själv\, som samtalar med moderatorn Gro Hansen efter filmen. Sj
-	ung för mig Arja! är ett nära porträtt av den legendariska sångerskan och 
-	människorättskämpen Arja Saijonmaa. Hon berättar personligt om sin livslån
-	ga vänskap med den grekiske kompositören och frihetskämpen Mikis Theodorak
-	is\, och hur denna format hennes konstnärskap och politiska kamp. Med sång
-	en som vapen blev Arja en kompromisslös röst för fred och demokrati och i 
-	filmen får vi genom privata hemmavideor och unika arkivbilder följa hennes
-	 väg från barndomens Finland till de stora internationella scenerna. Sveri
-	gepremiär 13 november. Smygpremiären av Sjung för mig\, Arja! den 12 novem
-	ber 16:00 följs av ett samtal med Arja Saijonmaa. Moderator: Gro Hansen.\n
-	\nMedverkande: Arja Saijonmaa\, och Mikos Theodorakis. Originaltitel Land 
-	Produktionsår Premiär Längd Genre Distributör Språk Textning Laula minulle
-	 Arja! Finland\, Sverige 2026 13 nov 2026 95 min Dokumentär Lucky Dogs Fin
-	ska Svenska
-URL:https://fyrisbiografen.se/sjung-for-mig-arja
-LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT95M
-END:VEVENT
-BEGIN:VEVENT
-UID:25f2c88e3f11accb955b24aa01b4748e@fyrisbio-calendar
-SUMMARY:Arkipelag (Eng. text)
-DTSTAMP:20261201T075844Z
-DTSTART:20261202T190000Z
-DESCRIPTION:English subtitles\n\nIntense drama meets dark humour as Alex Sc
-	hulman makes his directorial debut with Arkipelag (international title: Ad
-	ult Supervision)\, starring Gustaf Skarsgård\, Fares Fares and Linus Wahlg
-	ren as three fathers who accompany their daughters on a school trip to hel
-	l. Stranded with a rowdy group of teenagers on an idyllic island in the St
-	ockholm archipelago\, they are confronted with traumatic memories of their
-	 own teenage years. Just like the youngsters\, they soon find themselves h
-	aving to navigate the fine line between play and dangerous power struggles
-	\, and between victim and perpetrator. Arkipelag is Sweden’s official subm
-	ission for this year’s Academy Awards.\n\nMedverkande: Fares Fares\, Gusta
-	f Skarsgård\, och Linus Wahlgren. Originaltitel Land Produktionsår Premiär
-	 Längd Genre Åldersgräns Distributör Språk Textning Arkipelag Sverige 2026
-	 9 okt 2026 107 min Dramathriller Från 15 år Scanbox Svenska Engelska
-URL:https://fyrisbiografen.se/arkipelag-eng-text
-LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT107M
-END:VEVENT
-BEGIN:VEVENT
-UID:28ec9f6583f19af722c1ad2e69683831@fyrisbio-calendar
-SUMMARY:Wild Horse Nine
-DTSTAMP:20261201T075844Z
-DTSTART:20261202T191500Z
-DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
-	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
-	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
-	 (spelade av Sam Rockwell och John Malkovich) på ett farligt uppdrag från 
-	Santiago till Påsköarna.\n\nMedverkande: Sam Rockwell\, John Malkovich\, P
-	arker Posey\, Steve Buscemi\, och Tom Waits. Land Produktionsår Premiär Lä
-	ngd Genre Distributör Språk Textning USA 2026 20 nov 2026 118 min Drama\, 
-	thriller\, komedi Walt Disney Engelska Svenska
-URL:https://fyrisbiografen.se/wild-horse-nine
-LOCATION:Fyrisbiografen\, Salong 1
-DURATION:PT118M
-END:VEVENT
-BEGIN:VEVENT
-UID:5ddf3efde77724b065350fb14d8b6bdb@fyrisbio-calendar
-SUMMARY:Arne Goes to Space
-DTSTAMP:20261201T075844Z
-DTSTART:20261203T114500Z
-DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
-	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
-	tomjording kraschlandar bakom vedboden vänds tillvaron upp och ned - Stefa
-	n vill inte ha någon snyltande rymdgubbe under sitt tak\, medan Arne välko
-	mnar den meterhöga figuren och döper honom till Roland. När Arnes hälsa sv
-	iktar tvingas Stefan hantera både sin nya inneboende och insikten att live
-	t kanske aldrig blir detsamma. Arne Goes to Space är en varm komedi som åt
-	erförenar Lassgård och Jähkel för första gången sedan Jägarna. Filmen hade
-	 världspremiär i tävlingssektionen Discovery vid Toronto International Fil
-	m Festival i september.\n\nMedverkande: Lennart Jähkel\, Rolf Lassgård\, M
-	argareta Pettersson\, Kiran Shah\, och Mikael Segerström. Originaltitel La
-	nd Produktionsår Premiär Längd Genre Distributör Producent Språk Textning 
-	Arne Goes to Space Sverige 2026 20 nov 2026 100 min Komedi NonStop Anette 
-	Brantin Svenska Svenska
-URL:https://fyrisbiografen.se/arne-goes-to-space
-LOCATION:Fyrisbiografen\, Salong 1
-DURATION:PT100M
-END:VEVENT
-BEGIN:VEVENT
-UID:ae7d8e3fb9218323c28284d173c1fb16@fyrisbio-calendar
-SUMMARY:Kärlek över Tanger
-DTSTAMP:20261201T075844Z
-DTSTART:20261203T120000Z
-DESCRIPTION:Kort tid kvar\n\nEn sensuell och hjärtevärmande feelgood\, som 
-	slår fast att ålderdom är allt annat än att säga adjö till bångstyrighet\,
-	 livslust\, drömmar och het passion - vinnare av publikpriset på Göteborg 
-	Filmfestival! Maryam Touzani följer upp succén Den blå kaftanen med den le
-	gendariska Carmen Maura i huvudrollen som den livsbejakande María Ángeles.
-	 Hon älskar sitt liv på Calle Malaga i Tangers färgstarka spanska kvarter 
-	men när dottern bestämmer sig för att sälja hennes lägenhet iscensätter ho
-	n en hemlig plan - som innefattar sprit\, spel och dobbel\, och återköp av
-	 de möbler som dottern sålt. Och på köpet får hon en kittlande överrasknin
-	g.\n\nMedverkande: Carmen Maura\, Marta Etura\, Ahmed Boulane\, María Alfo
-	nsa Rosso\, och Miguel Garcés. Originaltitel Land Produktionsår Premiär Lä
-	ngd Genre Distributör Språk Textning Calle Malaga Marocko\, Spanien 2025 9
-	 okt 2026 116 min Drama Folkets Bio Arabiska\, spanska Svenska
-URL:https://fyrisbiografen.se/karlek-over-tanger
-LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT116M
-END:VEVENT
-BEGIN:VEVENT
-UID:16c3608766857d34898fe7f415f92749@fyrisbio-calendar
-SUMMARY:Wild Horse Nine
-DTSTAMP:20261201T075844Z
-DTSTART:20261203T140000Z
-DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
-	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
-	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
-	 (spelade av Sam Rockwell och John Malkovich) på ett farligt uppdrag från 
-	Santiago till Påsköarna.\n\nMedverkande: Sam Rockwell\, John Malkovich\, P
-	arker Posey\, Steve Buscemi\, och Tom Waits. Land Produktionsår Premiär Lä
-	ngd Genre Distributör Språk Textning USA 2026 20 nov 2026 118 min Drama\, 
-	thriller\, komedi Walt Disney Engelska Svenska
-URL:https://fyrisbiografen.se/wild-horse-nine
-LOCATION:Fyrisbiografen\, Salong 1
-DURATION:PT118M
-END:VEVENT
-BEGIN:VEVENT
-UID:d44cf5bb2f370d2eb286eaebba074128@fyrisbio-calendar
-SUMMARY:En sorglig och vacker värld
-DTSTAMP:20261201T075844Z
-DTSTART:20261203T142000Z
-DESCRIPTION:Kort tid kvar\n\nNujum al'amal w al'alamNujum al'amal...🔍 Liban
-	on 2025 6 nov 2026 109 min Drama Folkets Bio Arabiska Svenska En episk kär
-	lekshistoria om Nino och Yasmina i ett Beirut märkt av tiden. Födda på sam
-	ma dag verkar Nino och Yasmina vara ämnade för varandra. Under tre decenni
-	er av passion\, hjärtesorg och hopp sätts deras starka band på prov. Men n
-	är världen runt dem riskerar att falla samman måste de bestämma om de våga
-	r bygga ett liv tillsammans i Libanon eller lämna det land de älskar. En s
-	aga där kärlek och humor blir den sista formen av motståndskraft.\n\nMedve
-	rkande: Mounia Akl\, Hasan Akil\, Julia Kassar\, Camille Salameh\, Tino Ka
-	ram\, och Nadyn Chalhoub. Originaltitel Land Produktionsår Premiär Längd G
-	enre Distributör Språk Textning Nujum al'amal w al'alamNujum al'amal...🔍 L
-	ibanon 2025 6 nov 2026 109 min Drama Folkets Bio Arabiska Svenska
-URL:https://fyrisbiografen.se/en-sorglig-och-vacker-varld
-LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT109M
-END:VEVENT
-BEGIN:VEVENT
-UID:0ddf4af329029a68476e7ab1164cc9b2@fyrisbio-calendar
-SUMMARY:Det finns inga bra karlar
-DTSTAMP:20261201T075844Z
-DTSTART:20261203T163000Z
-DESCRIPTION:Naru är en 30 år gammal kamerakvinna i Kabul strax före taliban
-	ernas offensiv 2021. Hon lever separerad från sin otrogne make men vågar i
-	nte ansöka om skilsmässa av rädsla för att förlora vårdnaden om sin unge s
-	on. När hon lyckas göra ett uppmärksammat reportage genom att intervjua af
-	ghanska kvinnor som vägrar tala med manliga journalister får hon en ny tjä
-	nst på nyhetsredaktionen. Där börjar hon arbeta tillsammans med Qodrat\, e
-	n 50 år gammal gift reporter. I takt med att deras samarbete fördjupas väx
-	er en nära relation fram\, och Naru tvingas ompröva sin övertygelse om att
-	 det inte längre finns några bra karlar kvar i hennes värld. Det finns ing
-	a bra karlar (No Good Men) var öppningsfilm på Berlin Filmfestival 2026\, 
-	och tävlar om FIPRESCI-priset vid Stockholms filmfestival i november.\n\nM
-	edverkande: Katja Adomeit\, Marina Marhuenda\, och Xavier Rocher. Original
-	titel Land Produktionsår Premiär Längd Genre Distributör Språk Textning Ka
-	bul Jan Afghanistan 2026 27 nov 2026 103 min Drama Edge Dari Svenska
-URL:https://fyrisbiografen.se/det-finns-inga-bra-karlar
-LOCATION:Fyrisbiografen\, Salong 1
-DURATION:PT103M
-END:VEVENT
-BEGIN:VEVENT
-UID:1a323233f3299ae4f0c798d238269ad7@fyrisbio-calendar
+UID:5496691d5cdcfb4fdedaf294ab787001@fyrisbio-calendar
 SUMMARY:Chopin - en sonat i Paris
-DTSTAMP:20261201T075844Z
-DTSTART:20261203T164000Z
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T150000Z
 DESCRIPTION:Polen\, Frankrike\, SpanienPolen\, Frankrike...🔍 2025 27 nov 20
 	26 113 min Drama Från 11 år Maywin Media Franska Svenska Paris\, 1835. Fry
 	deryk Chopin är 25 år och Europas mest omtalade pianist och tonsättare. Ti
@@ -419,10 +556,50 @@ LOCATION:Fyrisbiografen\, Salong 2
 DURATION:PT113M
 END:VEVENT
 BEGIN:VEVENT
-UID:2bb90e42fccccb6c3ee84ad3db8ecb29@fyrisbio-calendar
+UID:3718900d0d6be518373c2546947cd364@fyrisbio-calendar
+SUMMARY:Wild Horse Nine
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T161000Z
+DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
+	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
+	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
+	 (spelade av Sam Rockwell och John Malkovich) på ett farligt uppdrag från 
+	Santiago till Påsköarna.\n\nMedverkande: Sam Rockwell\, John Malkovich\, P
+	arker Posey\, Steve Buscemi\, och Tom Waits. Land Produktionsår Premiär Lä
+	ngd Genre Distributör Språk Textning USA 2026 20 nov 2026 118 min Drama\, 
+	thriller\, komedi Walt Disney Engelska Svenska
+URL:https://fyrisbiografen.se/wild-horse-nine
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT118M
+END:VEVENT
+BEGIN:VEVENT
+UID:82596426356cb57afc00e3d326de45a1@fyrisbio-calendar
+SUMMARY:Det finns inga bra karlar
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T172000Z
+DESCRIPTION:Naru är en 30 år gammal kamerakvinna i Kabul strax före taliban
+	ernas offensiv 2021. Hon lever separerad från sin otrogne make men vågar i
+	nte ansöka om skilsmässa av rädsla för att förlora vårdnaden om sin unge s
+	on. När hon lyckas göra ett uppmärksammat reportage genom att intervjua af
+	ghanska kvinnor som vägrar tala med manliga journalister får hon en ny tjä
+	nst på nyhetsredaktionen. Där börjar hon arbeta tillsammans med Qodrat\, e
+	n 50 år gammal gift reporter. I takt med att deras samarbete fördjupas väx
+	er en nära relation fram\, och Naru tvingas ompröva sin övertygelse om att
+	 det inte längre finns några bra karlar kvar i hennes värld. Det finns ing
+	a bra karlar (No Good Men) var öppningsfilm på Berlin Filmfestival 2026\, 
+	och tävlar om FIPRESCI-priset vid Stockholms filmfestival i november.\n\nM
+	edverkande: Katja Adomeit\, Marina Marhuenda\, och Xavier Rocher. Original
+	titel Land Produktionsår Premiär Längd Genre Distributör Språk Textning Ka
+	bul Jan Afghanistan 2026 27 nov 2026 103 min Drama Edge Dari Svenska
+URL:https://fyrisbiografen.se/det-finns-inga-bra-karlar
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT103M
+END:VEVENT
+BEGIN:VEVENT
+UID:7ca8a53167300739520202f52b3b05e0@fyrisbio-calendar
 SUMMARY:You Can See Everything
-DTSTAMP:20261201T075844Z
-DTSTART:20261203T184500Z
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T184000Z
 DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
 	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
 	eam för att dokumentera varje steg hon tar. Det som börjar som ett intimt 
@@ -436,49 +613,84 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT174M
 END:VEVENT
 BEGIN:VEVENT
-UID:21e46225a054c8ba21fa8f04334e265e@fyrisbio-calendar
-SUMMARY:Woman and Child
-DTSTAMP:20261201T075844Z
-DTSTART:20261203T190000Z
-DESCRIPTION:Eva Dottelonde...🔍 Persiska Svenska Mahnaz\, en 40-årig sjukskö
-	terska och änka\, balanserar vardagslivets utmaningar tillsammans med sina
-	 två barn. Hon förbereder sig för äktenskap med Hamid\, en charmig men man
-	ipulativ ambulansförare som kräver att hennes barn döljs för hans konserva
-	tiva familj. När sonen Aliyar blir avstängd från skolan och en tragisk oly
-	cka inträffar\, omvandlas Mahnaz sorg till ett rasande sökande efter rättv
-	isa. Hon konfronterar systemfel och patriarkala strukturer som sålt henne 
-	som en vara i äktenskapsmarknaden\, vilket leder henne till en våldsam kam
-	p där hon vägrar att tystna.\n\nMedverkande: Parinaz Izadyar\, Payman Maad
-	i\, Soha Niasti\, Sinan Mohebi\, Hassan Pourshirazi\, och Fereshteh Sadre 
-	Orafaiy. Land Produktionsår Premiär Längd Genre Distributör Producent Språ
-	k Textning Iran 2025 27 nov 2026 131 min Drama TriArt Eva Dottelonde...🔍 P
-	ersiska Svenska
-URL:https://fyrisbiografen.se/woman-and-child
+UID:00d681b62d756a61dae3a10b09efc8ab@fyrisbio-calendar
+SUMMARY:Paper Tiger
+DTSTAMP:20261202T093527Z
+DTSTART:20261205T193000Z
+DESCRIPTION:I 1980-talets New York försöker ingenjören Irwin och hans fru H
+	ester (Miles Teller och Scarlett Johansson) klara vardagen med tonårssöner
+	na Scott och Ben trots skral ekonomi. När Irwins bror\, den före detta pol
+	isen Gary (Adam Driver)\, en kväll kommer på besök presenterar han en plan
+	 för att få fram snabba pengar. Gary behöver Irwins expertis för att start
+	a ett företag som ska hantera logistiken kring en välbehövlig kanalrensnin
+	g i stan. Att man måste hantera en grupp ryska affärsmän känns inte som nå
+	got problem\, tills bröderna plötsligt är involverade med den ryska maffia
+	n och svävar i livsfara. James Gray har skrivit och regisserat den hyllade
+	 thrillern Paper Tiger\, som visades inom tävlan på filmfestivalen i Canne
+	s.\n\nMedverkande: Adam Driver\, Miles Teller\, och Scarlett Johansson. La
+	nd Produktionsår Premiär Längd Genre Distributör Språk Textning USA\, Ital
+	ien\, Brasilien 2025 27 nov 2026 115 min Thriller Scanbox Engelska Svenska
+URL:https://fyrisbiografen.se/paper-tiger
 LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT131M
+DURATION:PT115M
 END:VEVENT
 BEGIN:VEVENT
-UID:331a054d3847ddb4b234803be97943f2@fyrisbio-calendar
-SUMMARY:The Christophers
-DTSTAMP:20261201T075844Z
-DTSTART:20261204T164500Z
-DESCRIPTION:Premiär\n\nLaurie tar jobb som assistent till den världsberömda
-	 konstnären Julian Sklar\, som var en stjärna inom Londons popkonst på 60-
-	 och 70-talet. Vad Julian inte vet är att Laurie är ditskickad av hans två
-	 giriga vuxna barn för att färdigställa hans gamla ofullbordade målningar.
-	 Ian McKellen gör en oförglömlig roll som excentrisk konstnär i Steven Sod
-	erberghs mörkt komiska men varma kritikerfavorit.\n\nMedverkande: Michaela
-	 Coel\, och Ian McKellen. Land Produktionsår Premiär Längd Genre Distribut
-	ör Språk Textning Storbritannien 2025 4 dec 2026 100 min Dramakomedi NonSt
-	op Engelska Svenska
-URL:https://fyrisbiografen.se/the-christophers
+UID:034ab859af9762c35f6a802d98e3ad16@fyrisbio-calendar
+SUMMARY:Lilla Amélie eller tecknet för regn
+DTSTAMP:20261202T093527Z
+DTSTART:20261206T120000Z
+DESCRIPTION:Sista visningen\n\nAmélie et la métaphysique des tubesAmélie et
+	 la...🔍 Frankrike 2025 13 nov 2026 77 min Animerad familjefilm Från 7 år F
+	rån ca 7 år Njutafilms Claire La Combe...🔍 Svenska (dubbat) Svenska Amélie
+	 är en liten belgisk flicka född i Japan. Världen är ett mysterium för hen
+	ne tills den dag hon mirakulöst upplever den fantastiska smaken av vit cho
+	klad. Hennes sinnen och vilda nyfikenhet väcks till liv. Lilla Amélie börj
+	ar utforska naturens underverk\, språkets magiska kraft och livets alla sm
+	å och stora frågor. Hon knyter ett nära band till familjens hushållerska N
+	ishio-san som avslöjar de känslor som döljs under ytan i familjens idyllis
+	ka liv. Lilla Amélie eller tecknet för regn (Amélie et la métaphysique des
+	 tubes) är en animerad film för barn\, föräldrar och mor- och farföräldrar
+	. Den är baserad på en självbiografisk roman av den belgiska författaren A
+	mélie Nothomb\, som tillbringade sina första år i Japan. Historien följer 
+	Amélie från 2 till 4 års ålder och visar hennes syn på livet\, Japan och m
+	änniskorna. För Amélie står allt på spel\; sorg\, lycka\, liv och död. Lil
+	la Amélie eller tecknet för regn är en ömsint\, gripande och visuellt trol
+	lbinande film som är helt unik. Vinnare av publikens pris vid Annecy Inter
+	national Animation Film Festival 2025\, och nominerad till en Oscar för Bä
+	sta animerade film. Originaltitel Land Produktionsår Premiär Längd Genre Å
+	ldersgräns Rek. ålder Distributör Producent Språk Textning Amélie et la mé
+	taphysique des tubesAmélie et la...🔍 Frankrike 2025 13 nov 2026 77 min Ani
+	merad familjefilm Från 7 år Från ca 7 år Njutafilms Claire La Combe...🔍 Sv
+	enska (dubbat) Svenska
+URL:https://fyrisbiografen.se/lilla-amelie-eller-tecknet-for-regn
 LOCATION:Fyrisbiografen\, Salong 2
-DURATION:PT100M
+DURATION:PT77M
+END:VEVENT
+BEGIN:VEVENT
+UID:f568791e6a4740365d67066222c258c8@fyrisbio-calendar
+SUMMARY:Jakten på Jultomten
+DTSTAMP:20261202T093527Z
+DTSTART:20261206T121000Z
+DESCRIPTION:Williams föräldrar jobbar jämt och har inte riktigt tid för sit
+	t barn. Istället ger de honom allt han pekar på. När William inte kan komm
+	a på någonting att önska sig i julklapp så önskar han sig självaste jultom
+	ten - och sagt och gjort så anlitar hans pappa en berömd jägare... Julens 
+	magi är hotad men som tur är blir den jämnåriga Alice varse vad som pågår\
+	, och nu måste barnen försöka stoppa jägaren och ställa allt till rätta. J
+	akten på jultomten är en charmig\, spännande och fantasieggande berättelse
+	 om julens magi och det som faktiskt är viktigare än paket. Passar barn i 
+	åldrarna ca. 4-8 år. Originaltitel Land Produktionsår Premiär Längd Genre 
+	Åldersgräns Distributör Språk Textning Opération Père Noël Frankrike 2026 
+	27 nov 2026 35 min Animerad barnfilm Barntillåten Smorgasbord Svenska (dub
+	bat) Ej angivet
+URL:https://fyrisbiografen.se/jakten-pa-jultomten
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT35M
 END:VEVENT
 BEGIN:VEVENT
 UID:0a63898a805cdf66624721fa77387aa6@fyrisbio-calendar
 SUMMARY:Fanny och Alexander
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093527Z
 DTSTART:20261206T131500Z
 DESCRIPTION:Klassiker / English subtitles\n\nVarmt välkommen att ladda upp 
 	inför julen med julfilmernas julfilm – Ingmar Bergmans älskade och odödlig
@@ -514,9 +726,41 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT188M
 END:VEVENT
 BEGIN:VEVENT
+UID:65b90227bf8b3423fbd011a4427f5419@fyrisbio-calendar
+SUMMARY:Wildwood
+DTSTAMP:20261202T093527Z
+DTSTART:20261206T134500Z
+DESCRIPTION:Hur långt skulle du gå för dem du älskar? Wildwood från animati
+	onsstudion Laika (Coraline) är ett storslaget äventyr om kärlek\, uppoffri
+	ngar och den magi som visar sig när vi vågar blicka bortom det välbekanta.
+	 Denna mästerliga stop motion-film har tagit 16 år att färdigställa\, och 
+	är en framtida klassiker och en stark Oscarskandidat. När hennes lillebror
+	 rövas bort av en flock kråkor ger sig den envisa tonåringen Prue McKeel u
+	t på ett desperat räddningsuppdrag i den ogenomträngliga vildmarken – en f
+	örtrollad skog som döljer sig strax utanför Portland i Oregon. Vid sin sid
+	a har hon sin klantige men lojale klasskamrat Curtis Mehlberg\, och tillsa
+	mmans tar de sig genom en värld fylld av talande djur\, banditer och mäkti
+	ga gestalter som drivs av sorg och ambition. När de båda dras in i en konf
+	likt som hotar hela skogens balans måste Prue hitta en styrka och tro inom
+	 sig som hon inte visste att hon hade. Om hon ska kunna rädda sin bror och
+	 skydda Wildwoods sköra framtid måste hon våga riskera allt. 8\,7 på IMDb\
+	, 100% på Rotten Tomatoes! "Ett filmiskt mästerverk" – Screenrant "Ett his
+	nande fantasyäventyr" – The Hollywood Reporter "Ett visuellt mästerverk so
+	m får mig att tappa hakan gång på gång" – Moviezine\n\nMedverkande: Peyton
+	 Elizabeth Lee\, Jacob Tremblay\, Carey Mulligan\, Mahershala Ali\, Angela
+	 Bassett\, Awkwafina\, Maya Erskine\, Jake Johnson\, Charlie Day\, Tom Wai
+	ts\, Richard E. Grant\, och Amandla Stenberg. Land Produktionsår Premiär L
+	ängd Genre Åldersgräns Rek. ålder Distributör Språk Textning USA 2026 28 o
+	kt 2026 130 min Fantasyäventyr Från 11 år Från 11 år SF Studios Engelska S
+	venska
+URL:https://fyrisbiografen.se/wildwood
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT130M
+END:VEVENT
+BEGIN:VEVENT
 UID:45c6a72f0686f51575f42c83cd4e5fc2@fyrisbio-calendar
 SUMMARY:The Christophers
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093527Z
 DTSTART:20261206T163000Z
 DESCRIPTION:Stickbio\n\nLaurie tar jobb som assistent till den världsberömd
 	a konstnären Julian Sklar\, som var en stjärna inom Londons popkonst på 60
@@ -532,9 +776,236 @@ LOCATION:Fyrisbiografen\, Salong 2
 DURATION:PT100M
 END:VEVENT
 BEGIN:VEVENT
+UID:ec94b8c4559d4222d2509db6ee6c0a4a@fyrisbio-calendar
+SUMMARY:Arne Goes to Space
+DTSTAMP:20261202T093527Z
+DTSTART:20261206T170000Z
+DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
+	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
+	tomjording kraschlandar bakom vedboden vänds tillvaron upp och ned - Stefa
+	n vill inte ha någon snyltande rymdgubbe under sitt tak\, medan Arne välko
+	mnar den meterhöga figuren och döper honom till Roland. När Arnes hälsa sv
+	iktar tvingas Stefan hantera både sin nya inneboende och insikten att live
+	t kanske aldrig blir detsamma. Arne Goes to Space är en varm komedi som åt
+	erförenar Lassgård och Jähkel för första gången sedan Jägarna. Filmen hade
+	 världspremiär i tävlingssektionen Discovery vid Toronto International Fil
+	m Festival i september.\n\nMedverkande: Lennart Jähkel\, Rolf Lassgård\, M
+	argareta Pettersson\, Kiran Shah\, och Mikael Segerström. Originaltitel La
+	nd Produktionsår Premiär Längd Genre Distributör Producent Språk Textning 
+	Arne Goes to Space Sverige 2026 20 nov 2026 100 min Komedi NonStop Anette 
+	Brantin Svenska Svenska
+URL:https://fyrisbiografen.se/arne-goes-to-space
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT100M
+END:VEVENT
+BEGIN:VEVENT
+UID:b6cc8bb7c96252baeed15e5ba887347d@fyrisbio-calendar
+SUMMARY:De Gaulle: Frihetens röst
+DTSTAMP:20261202T093527Z
+DTSTART:20261206T184000Z
+DESCRIPTION:La Bataille De Gaulle : J'écris ton nomLa Bataille De...🔍 Frank
+	rike 2026 30 okt 2026 157 min Historiskt drama Franska Svenska Vi följer g
+	eneral de Gaulle från Frankrikes kollaps 1940 till befrielsen av Paris 194
+	4. Medan han kämpar för att ena Frankrike och säkra stöd från de allierade
+	 rasar kriget både på slagfältet och i den franska motståndsrörelsen som s
+	ätter sina liv på spel i kampen mot ockupationsmakten. Samtidigt följer vi
+	 de unga motståndskämparna Fernand och Livia\, vars kärlek växer mitt unde
+	r det brinnande kriget. De Gaulles stormiga relation med Winston Churchill
+	 och resten av den allierade ledningen leder också till politiska maktkamp
+	er och sammandrabbningar. DE GAULLE: FRIHETENS RÖST är en storslagen histo
+	risk berättelse om motstånd\, kärlek\, politisk makt och kampen för Frankr
+	ikes frihet. Detta är den andra av två filmer om Charles de Gaulle\, den f
+	örsta\, DE GAULLE: MOTSTÅNDETS PRIS hade premiär på Fyrisbiografen den 14 
+	augusti.\n\nMedverkande: Simon Abkarian\, Simon Russell Beale\, Janis Aher
+	n\, och Amy Alexander. Originaltitel Land Produktionsår Premiär Längd Genr
+	e Språk Textning La Bataille De Gaulle : J'écris ton nomLa Bataille De...🔍
+	 Frankrike 2026 30 okt 2026 157 min Historiskt drama Franska Svenska
+URL:https://fyrisbiografen.se/de-gaulle--frihetens-rost
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT157M
+END:VEVENT
+BEGIN:VEVENT
+UID:b316cbf6691fa52ba12e56806b7a3b59@fyrisbio-calendar
+SUMMARY:Paper Tiger
+DTSTAMP:20261202T093527Z
+DTSTART:20261206T191000Z
+DESCRIPTION:I 1980-talets New York försöker ingenjören Irwin och hans fru H
+	ester (Miles Teller och Scarlett Johansson) klara vardagen med tonårssöner
+	na Scott och Ben trots skral ekonomi. När Irwins bror\, den före detta pol
+	isen Gary (Adam Driver)\, en kväll kommer på besök presenterar han en plan
+	 för att få fram snabba pengar. Gary behöver Irwins expertis för att start
+	a ett företag som ska hantera logistiken kring en välbehövlig kanalrensnin
+	g i stan. Att man måste hantera en grupp ryska affärsmän känns inte som nå
+	got problem\, tills bröderna plötsligt är involverade med den ryska maffia
+	n och svävar i livsfara. James Gray har skrivit och regisserat den hyllade
+	 thrillern Paper Tiger\, som visades inom tävlan på filmfestivalen i Canne
+	s.\n\nMedverkande: Adam Driver\, Miles Teller\, och Scarlett Johansson. La
+	nd Produktionsår Premiär Längd Genre Distributör Språk Textning USA\, Ital
+	ien\, Brasilien 2025 27 nov 2026 115 min Thriller Scanbox Engelska Svenska
+URL:https://fyrisbiografen.se/paper-tiger
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT115M
+END:VEVENT
+BEGIN:VEVENT
+UID:20086282d3454415ed2e2d64b6bf2695@fyrisbio-calendar
+SUMMARY:Jävla karlar
+DTSTAMP:20261202T093527Z
+DTSTART:20261207T163000Z
+DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
+	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
+	I stället för att bli förkrossad blir Andrev exalterad över de möjligheter
+	 avslöjandet innebär. Med ett barns motståndskraft navigerar han genom liv
+	et och sin mammas mer eller mindre destruktiva förhållanden med olika män.
+	 Andrevs mamma drar till sig män med en oemotståndlig kraft\, men inte ens
+	 hon kan kontrollera hur de beter sig. Männen är som magiker eller konstnä
+	rer\, mördare eller tjuvar\, och precis som växtvärk dyker de upp oombedda
+	 och försvinner utan förvarning. Jävla karlar är en uppväxtskildring fylld
+	 av både mörker och humor. Den handlar om en pojke och hans mamma\, om en 
+	samling jävla karlar\, och om att inte bli en av dem själv. Filmen är regi
+	sserad av Jens Sjögren. Manus av Jakob Beckman baserat på Andrev Waldens A
+	ugustprisbelönade roman. Producent är Fredrik Heinig. I rollerna ser vi Al
+	iette Opheim\, Filip Berg\, David Book\, Jakob Öhrman\, Victor Norén och J
+	oel Spira. Besök av filmens regissör och fotograf på Fars dag\, söndag 8 n
+	ovember! Visningen av Jävla karlar 8/11 kl. 17:00 följs av ett samtal med 
+	filmens regissör Jens Sjögren och fotograf Niklas Johansson. Samtalsledare
+	: Maria Moreno.\n\nMedverkande: Aliette Opheim\, Filip Berg\, David Book\,
+	 Jakob Öhrman\, Victor Norén\, och Joel Spira. Land Produktionsår Premiär 
+	Längd Genre Åldersgräns Distributör Producent Språk Textning Sverige 2026 
+	6 nov 2026 108 min Drama Från 15 år SF Studios Fredrik Heinig Svenska Sven
+	ska
+URL:https://fyrisbiografen.se/javla-karlar
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT108M
+END:VEVENT
+BEGIN:VEVENT
+UID:6bba9955f459f2c386fc102ddf640b6a@fyrisbio-calendar
+SUMMARY:The Christophers
+DTSTAMP:20261202T093527Z
+DTSTART:20261207T164500Z
+DESCRIPTION:Laurie tar jobb som assistent till den världsberömda konstnären
+	 Julian Sklar\, som var en stjärna inom Londons popkonst på 60- och 70-tal
+	et. Vad Julian inte vet är att Laurie är ditskickad av hans två giriga vux
+	na barn för att färdigställa hans gamla ofullbordade målningar. Ian McKell
+	en gör en oförglömlig roll som excentrisk konstnär i Steven Soderberghs mö
+	rkt komiska men varma kritikerfavorit.\n\nMedverkande: Michaela Coel\, och
+	 Ian McKellen. Land Produktionsår Premiär Längd Genre Distributör Språk Te
+	xtning Storbritannien 2025 4 dec 2026 100 min Dramakomedi NonStop Engelska
+	 Svenska
+URL:https://fyrisbiografen.se/the-christophers
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT100M
+END:VEVENT
+BEGIN:VEVENT
+UID:86b6579853bff0f8e52878242cf3177c@fyrisbio-calendar
+SUMMARY:Wild Horse Nine
+DTSTAMP:20261202T093527Z
+DTSTART:20261207T185000Z
+DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
+	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
+	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
+	 (spelade av Sam Rockwell och John Malkovich) på ett farligt uppdrag från 
+	Santiago till Påsköarna.\n\nMedverkande: Sam Rockwell\, John Malkovich\, P
+	arker Posey\, Steve Buscemi\, och Tom Waits. Land Produktionsår Premiär Lä
+	ngd Genre Distributör Språk Textning USA 2026 20 nov 2026 118 min Drama\, 
+	thriller\, komedi Walt Disney Engelska Svenska
+URL:https://fyrisbiografen.se/wild-horse-nine
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT118M
+END:VEVENT
+BEGIN:VEVENT
+UID:d83aa748c846e86a446c31f94c5aa9c8@fyrisbio-calendar
+SUMMARY:Arkipelag
+DTSTAMP:20261202T093527Z
+DTSTART:20261207T190000Z
+DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
+	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
+	r tre pappor som följer med sina döttrar på en skolresa till helvetet. Str
+	andsatta med en stökig högstadieklass på en idyllisk skärgårdsö påminns de
+	 om egna tonårstrauman. Precis som ungdomarna tvingas de snart också inse 
+	hur svårt det är att dra gränsen mellan lek och farlig maktkamp\, och att 
+	skilja offer från förövare.\n\nMedverkande: Gustaf Skarsgård\, Fares Fares
+	\, och Linus Wahlgren. Land Produktionsår Premiär Längd Genre Distributör 
+	Språk Textning Sverige 2026 9 okt 2026 107 min Drama Scanbox Svenska Svens
+	ka
+URL:https://fyrisbiografen.se/arkipelag
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT107M
+END:VEVENT
+BEGIN:VEVENT
+UID:7c283a1c84daa8f55ab2aa1b2dc04fec@fyrisbio-calendar
+SUMMARY:Sjung för mig Arja!
+DTSTAMP:20261202T093527Z
+DTSTART:20261208T142000Z
+DESCRIPTION:Kort tid kvar\n\nVälkommen på smygpremiär av Sjung för mig Arja
+	! den 12 november kl. 16:00! Vi är glada och stolta över att gästas av ing
+	en mindre än Arja Saijonmaa själv\, som samtalar med moderatorn Gro Hansen
+	 efter filmen. Sjung för mig Arja! är ett nära porträtt av den legendarisk
+	a sångerskan och människorättskämpen Arja Saijonmaa. Hon berättar personli
+	gt om sin livslånga vänskap med den grekiske kompositören och frihetskämpe
+	n Mikis Theodorakis\, och hur denna format hennes konstnärskap och politis
+	ka kamp. Med sången som vapen blev Arja en kompromisslös röst för fred och
+	 demokrati och i filmen får vi genom privata hemmavideor och unika arkivbi
+	lder följa hennes väg från barndomens Finland till de stora internationell
+	a scenerna. Sverigepremiär 13 november. Smygpremiären av Sjung för mig\, A
+	rja! den 12 november 16:00 följs av ett samtal med Arja Saijonmaa. Moderat
+	or: Gro Hansen.\n\nMedverkande: Arja Saijonmaa\, och Mikos Theodorakis. Or
+	iginaltitel Land Produktionsår Premiär Längd Genre Distributör Språk Textn
+	ing Laula minulle Arja! Finland\, Sverige 2026 13 nov 2026 95 min Dokument
+	är Lucky Dogs Finska Svenska
+URL:https://fyrisbiografen.se/sjung-for-mig-arja
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT95M
+END:VEVENT
+BEGIN:VEVENT
+UID:3fea57eb72270c285e63e157992802b1@fyrisbio-calendar
+SUMMARY:Arne Goes to Space
+DTSTAMP:20261202T093527Z
+DTSTART:20261208T143000Z
+DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
+	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
+	tomjording kraschlandar bakom vedboden vänds tillvaron upp och ned - Stefa
+	n vill inte ha någon snyltande rymdgubbe under sitt tak\, medan Arne välko
+	mnar den meterhöga figuren och döper honom till Roland. När Arnes hälsa sv
+	iktar tvingas Stefan hantera både sin nya inneboende och insikten att live
+	t kanske aldrig blir detsamma. Arne Goes to Space är en varm komedi som åt
+	erförenar Lassgård och Jähkel för första gången sedan Jägarna. Filmen hade
+	 världspremiär i tävlingssektionen Discovery vid Toronto International Fil
+	m Festival i september.\n\nMedverkande: Lennart Jähkel\, Rolf Lassgård\, M
+	argareta Pettersson\, Kiran Shah\, och Mikael Segerström. Originaltitel La
+	nd Produktionsår Premiär Längd Genre Distributör Producent Språk Textning 
+	Arne Goes to Space Sverige 2026 20 nov 2026 100 min Komedi NonStop Anette 
+	Brantin Svenska Svenska
+URL:https://fyrisbiografen.se/arne-goes-to-space
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT100M
+END:VEVENT
+BEGIN:VEVENT
+UID:6a39256753c641c73d0003f98c7c844f@fyrisbio-calendar
+SUMMARY:Det finns inga bra karlar
+DTSTAMP:20261202T093527Z
+DTSTART:20261208T163000Z
+DESCRIPTION:Naru är en 30 år gammal kamerakvinna i Kabul strax före taliban
+	ernas offensiv 2021. Hon lever separerad från sin otrogne make men vågar i
+	nte ansöka om skilsmässa av rädsla för att förlora vårdnaden om sin unge s
+	on. När hon lyckas göra ett uppmärksammat reportage genom att intervjua af
+	ghanska kvinnor som vägrar tala med manliga journalister får hon en ny tjä
+	nst på nyhetsredaktionen. Där börjar hon arbeta tillsammans med Qodrat\, e
+	n 50 år gammal gift reporter. I takt med att deras samarbete fördjupas väx
+	er en nära relation fram\, och Naru tvingas ompröva sin övertygelse om att
+	 det inte längre finns några bra karlar kvar i hennes värld. Det finns ing
+	a bra karlar (No Good Men) var öppningsfilm på Berlin Filmfestival 2026\, 
+	och tävlar om FIPRESCI-priset vid Stockholms filmfestival i november.\n\nM
+	edverkande: Katja Adomeit\, Marina Marhuenda\, och Xavier Rocher. Original
+	titel Land Produktionsår Premiär Längd Genre Distributör Språk Textning Ka
+	bul Jan Afghanistan 2026 27 nov 2026 103 min Drama Edge Dari Svenska
+URL:https://fyrisbiografen.se/det-finns-inga-bra-karlar
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT103M
+END:VEVENT
+BEGIN:VEVENT
 UID:8a0f5919febe2e053435ff347eb898cc@fyrisbio-calendar
 SUMMARY:Nightborn
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093527Z
 DTSTART:20261208T164500Z
 DESCRIPTION:Ny finsk film\n\nSaga (Seidi Haarla) och Jon (Rupert Grint) har
 	 länge drömt om barn. När de flyttar till ett hus mitt i den finska skogen
@@ -568,9 +1039,374 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT92M
 END:VEVENT
 BEGIN:VEVENT
+UID:305be2ba0093bd65d9233988ec082db7@fyrisbio-calendar
+SUMMARY:Woman and Child
+DTSTAMP:20261202T093527Z
+DTSTART:20261208T184000Z
+DESCRIPTION:Kort tid kvar\n\nEva Dottelonde...🔍 Persiska Svenska Mahnaz\, e
+	n 40-årig sjuksköterska och änka\, balanserar vardagslivets utmaningar til
+	lsammans med sina två barn. Hon förbereder sig för äktenskap med Hamid\, e
+	n charmig men manipulativ ambulansförare som kräver att hennes barn döljs 
+	för hans konservativa familj. När sonen Aliyar blir avstängd från skolan o
+	ch en tragisk olycka inträffar\, omvandlas Mahnaz sorg till ett rasande sö
+	kande efter rättvisa. Hon konfronterar systemfel och patriarkala strukture
+	r som sålt henne som en vara i äktenskapsmarknaden\, vilket leder henne ti
+	ll en våldsam kamp där hon vägrar att tystna.\n\nMedverkande: Parinaz Izad
+	yar\, Payman Maadi\, Soha Niasti\, Sinan Mohebi\, Hassan Pourshirazi\, och
+	 Fereshteh Sadre Orafaiy. Land Produktionsår Premiär Längd Genre Distribut
+	ör Producent Språk Textning Iran 2025 27 nov 2026 131 min Drama TriArt Eva
+	 Dottelonde...🔍 Persiska Svenska
+URL:https://fyrisbiografen.se/woman-and-child
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT131M
+END:VEVENT
+BEGIN:VEVENT
+UID:83d7122977258659ed12cd1a8578463c@fyrisbio-calendar
+SUMMARY:Paper Tiger
+DTSTAMP:20261202T093527Z
+DTSTART:20261208T185000Z
+DESCRIPTION:I 1980-talets New York försöker ingenjören Irwin och hans fru H
+	ester (Miles Teller och Scarlett Johansson) klara vardagen med tonårssöner
+	na Scott och Ben trots skral ekonomi. När Irwins bror\, den före detta pol
+	isen Gary (Adam Driver)\, en kväll kommer på besök presenterar han en plan
+	 för att få fram snabba pengar. Gary behöver Irwins expertis för att start
+	a ett företag som ska hantera logistiken kring en välbehövlig kanalrensnin
+	g i stan. Att man måste hantera en grupp ryska affärsmän känns inte som nå
+	got problem\, tills bröderna plötsligt är involverade med den ryska maffia
+	n och svävar i livsfara. James Gray har skrivit och regisserat den hyllade
+	 thrillern Paper Tiger\, som visades inom tävlan på filmfestivalen i Canne
+	s.\n\nMedverkande: Adam Driver\, Miles Teller\, och Scarlett Johansson. La
+	nd Produktionsår Premiär Längd Genre Distributör Språk Textning USA\, Ital
+	ien\, Brasilien 2025 27 nov 2026 115 min Thriller Scanbox Engelska Svenska
+URL:https://fyrisbiografen.se/paper-tiger
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT115M
+END:VEVENT
+BEGIN:VEVENT
+UID:ab722efd49373c8acb62b7098469fcea@fyrisbio-calendar
+SUMMARY:Paper Tiger
+DTSTAMP:20261202T093527Z
+DTSTART:20261209T120000Z
+DESCRIPTION:I 1980-talets New York försöker ingenjören Irwin och hans fru H
+	ester (Miles Teller och Scarlett Johansson) klara vardagen med tonårssöner
+	na Scott och Ben trots skral ekonomi. När Irwins bror\, den före detta pol
+	isen Gary (Adam Driver)\, en kväll kommer på besök presenterar han en plan
+	 för att få fram snabba pengar. Gary behöver Irwins expertis för att start
+	a ett företag som ska hantera logistiken kring en välbehövlig kanalrensnin
+	g i stan. Att man måste hantera en grupp ryska affärsmän känns inte som nå
+	got problem\, tills bröderna plötsligt är involverade med den ryska maffia
+	n och svävar i livsfara. James Gray har skrivit och regisserat den hyllade
+	 thrillern Paper Tiger\, som visades inom tävlan på filmfestivalen i Canne
+	s.\n\nMedverkande: Adam Driver\, Miles Teller\, och Scarlett Johansson. La
+	nd Produktionsår Premiär Längd Genre Distributör Språk Textning USA\, Ital
+	ien\, Brasilien 2025 27 nov 2026 115 min Thriller Scanbox Engelska Svenska
+URL:https://fyrisbiografen.se/paper-tiger
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT115M
+END:VEVENT
+BEGIN:VEVENT
+UID:d486ff3bf17c2b172d49c5d5b27c221a@fyrisbio-calendar
+SUMMARY:Det finns inga bra karlar
+DTSTAMP:20261202T093527Z
+DTSTART:20261209T121000Z
+DESCRIPTION:Naru är en 30 år gammal kamerakvinna i Kabul strax före taliban
+	ernas offensiv 2021. Hon lever separerad från sin otrogne make men vågar i
+	nte ansöka om skilsmässa av rädsla för att förlora vårdnaden om sin unge s
+	on. När hon lyckas göra ett uppmärksammat reportage genom att intervjua af
+	ghanska kvinnor som vägrar tala med manliga journalister får hon en ny tjä
+	nst på nyhetsredaktionen. Där börjar hon arbeta tillsammans med Qodrat\, e
+	n 50 år gammal gift reporter. I takt med att deras samarbete fördjupas väx
+	er en nära relation fram\, och Naru tvingas ompröva sin övertygelse om att
+	 det inte längre finns några bra karlar kvar i hennes värld. Det finns ing
+	a bra karlar (No Good Men) var öppningsfilm på Berlin Filmfestival 2026\, 
+	och tävlar om FIPRESCI-priset vid Stockholms filmfestival i november.\n\nM
+	edverkande: Katja Adomeit\, Marina Marhuenda\, och Xavier Rocher. Original
+	titel Land Produktionsår Premiär Längd Genre Distributör Språk Textning Ka
+	bul Jan Afghanistan 2026 27 nov 2026 103 min Drama Edge Dari Svenska
+URL:https://fyrisbiografen.se/det-finns-inga-bra-karlar
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT103M
+END:VEVENT
+BEGIN:VEVENT
+UID:6a78c2f77d6158d3c6e4f74d72ab0006@fyrisbio-calendar
+SUMMARY:Jävla karlar
+DTSTAMP:20261202T093527Z
+DTSTART:20261209T142000Z
+DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
+	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
+	I stället för att bli förkrossad blir Andrev exalterad över de möjligheter
+	 avslöjandet innebär. Med ett barns motståndskraft navigerar han genom liv
+	et och sin mammas mer eller mindre destruktiva förhållanden med olika män.
+	 Andrevs mamma drar till sig män med en oemotståndlig kraft\, men inte ens
+	 hon kan kontrollera hur de beter sig. Männen är som magiker eller konstnä
+	rer\, mördare eller tjuvar\, och precis som växtvärk dyker de upp oombedda
+	 och försvinner utan förvarning. Jävla karlar är en uppväxtskildring fylld
+	 av både mörker och humor. Den handlar om en pojke och hans mamma\, om en 
+	samling jävla karlar\, och om att inte bli en av dem själv. Filmen är regi
+	sserad av Jens Sjögren. Manus av Jakob Beckman baserat på Andrev Waldens A
+	ugustprisbelönade roman. Producent är Fredrik Heinig. I rollerna ser vi Al
+	iette Opheim\, Filip Berg\, David Book\, Jakob Öhrman\, Victor Norén och J
+	oel Spira. Besök av filmens regissör och fotograf på Fars dag\, söndag 8 n
+	ovember! Visningen av Jävla karlar 8/11 kl. 17:00 följs av ett samtal med 
+	filmens regissör Jens Sjögren och fotograf Niklas Johansson. Samtalsledare
+	: Maria Moreno.\n\nMedverkande: Aliette Opheim\, Filip Berg\, David Book\,
+	 Jakob Öhrman\, Victor Norén\, och Joel Spira. Land Produktionsår Premiär 
+	Längd Genre Åldersgräns Distributör Producent Språk Textning Sverige 2026 
+	6 nov 2026 108 min Drama Från 15 år SF Studios Fredrik Heinig Svenska Sven
+	ska
+URL:https://fyrisbiografen.se/javla-karlar
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT108M
+END:VEVENT
+BEGIN:VEVENT
+UID:43f3531f996b3061783d0b011dd95bff@fyrisbio-calendar
+SUMMARY:Kärlek över Tanger
+DTSTAMP:20261202T093527Z
+DTSTART:20261209T143000Z
+DESCRIPTION:Kort tid kvar\n\nEn sensuell och hjärtevärmande feelgood\, som 
+	slår fast att ålderdom är allt annat än att säga adjö till bångstyrighet\,
+	 livslust\, drömmar och het passion - vinnare av publikpriset på Göteborg 
+	Filmfestival! Maryam Touzani följer upp succén Den blå kaftanen med den le
+	gendariska Carmen Maura i huvudrollen som den livsbejakande María Ángeles.
+	 Hon älskar sitt liv på Calle Malaga i Tangers färgstarka spanska kvarter 
+	men när dottern bestämmer sig för att sälja hennes lägenhet iscensätter ho
+	n en hemlig plan - som innefattar sprit\, spel och dobbel\, och återköp av
+	 de möbler som dottern sålt. Och på köpet får hon en kittlande överrasknin
+	g.\n\nMedverkande: Carmen Maura\, Marta Etura\, Ahmed Boulane\, María Alfo
+	nsa Rosso\, och Miguel Garcés. Originaltitel Land Produktionsår Premiär Lä
+	ngd Genre Distributör Språk Textning Calle Malaga Marocko\, Spanien 2025 9
+	 okt 2026 116 min Drama Folkets Bio Arabiska\, spanska Svenska
+URL:https://fyrisbiografen.se/karlek-over-tanger
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT116M
+END:VEVENT
+BEGIN:VEVENT
+UID:2afde786bfd9c2ec888a25ba66dd3062@fyrisbio-calendar
+SUMMARY:The Christophers
+DTSTAMP:20261202T093527Z
+DTSTART:20261209T164000Z
+DESCRIPTION:Laurie tar jobb som assistent till den världsberömda konstnären
+	 Julian Sklar\, som var en stjärna inom Londons popkonst på 60- och 70-tal
+	et. Vad Julian inte vet är att Laurie är ditskickad av hans två giriga vux
+	na barn för att färdigställa hans gamla ofullbordade målningar. Ian McKell
+	en gör en oförglömlig roll som excentrisk konstnär i Steven Soderberghs mö
+	rkt komiska men varma kritikerfavorit.\n\nMedverkande: Michaela Coel\, och
+	 Ian McKellen. Land Produktionsår Premiär Längd Genre Distributör Språk Te
+	xtning Storbritannien 2025 4 dec 2026 100 min Dramakomedi NonStop Engelska
+	 Svenska
+URL:https://fyrisbiografen.se/the-christophers
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT100M
+END:VEVENT
+BEGIN:VEVENT
+UID:186d0e88659e54a6a961443d203f0e05@fyrisbio-calendar
+SUMMARY:Chopin - en sonat i Paris
+DTSTAMP:20261202T093527Z
+DTSTART:20261209T165000Z
+DESCRIPTION:Polen\, Frankrike\, SpanienPolen\, Frankrike...🔍 2025 27 nov 20
+	26 113 min Drama Från 11 år Maywin Media Franska Svenska Paris\, 1835. Fry
+	deryk Chopin är 25 år och Europas mest omtalade pianist och tonsättare. Ti
+	llsammans med bästa vännen Franz Liszt erövrar han de parisiska salongerna
+	\, uppträder inför kungligheter och blir sin tids stora musikidol. Men med
+	an berömmelsen växer får Chopin veta att han lider av tuberkulos. När han 
+	inser att hans dagar är räknade väljer han inte att dra sig undan\, utan a
+	tt älska\, festa\, komponera nya mästerverk och leva intensivare än någons
+	in. Ett storslaget kostymdrama om geniet bakom några av musikhistoriens me
+	st älskade verk. Originaltitel Land Produktionsår Premiär Längd Genre Ålde
+	rsgräns Distributör Språk Textning Chopin\, Chopin! Polen\, Frankrike\, Sp
+	anienPolen\, Frankrike...🔍 2025 27 nov 2026 113 min Drama Från 11 år Maywi
+	n Media Franska Svenska
+URL:https://fyrisbiografen.se/chopin-en-sonat-i-paris
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT113M
+END:VEVENT
+BEGIN:VEVENT
+UID:b0bba561ce75dbe16c09b5636803c222@fyrisbio-calendar
+SUMMARY:You Can See Everything
+DTSTAMP:20261202T093527Z
+DTSTART:20261209T185000Z
+DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
+	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
+	eam för att dokumentera varje steg hon tar. Det som börjar som ett intimt 
+	porträtt av en gåtfull dömd bedragare blir en omtumlande treårig färd ner 
+	i avgrunden. De gränstänjande regissörerna Nathan Fielder och Lance Oppenh
+	eim har gjort en av årets mest omtalade filmer\, YOU CAN SEE EVERYTHING. -
+	-- Fler visningar tillkommer! --- Land Produktionsår Premiär Längd Genre S
+	pråk Textning USA 2026 21 nov 2026 174 min Dokumentär Engelska Svenska
+URL:https://fyrisbiografen.se/you-can-see-everything-
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT174M
+END:VEVENT
+BEGIN:VEVENT
+UID:22410d71b27ff7516d14bf43c46bcb78@fyrisbio-calendar
+SUMMARY:En sorglig och vacker värld
+DTSTAMP:20261202T093528Z
+DTSTART:20261209T191000Z
+DESCRIPTION:Sista visningen\n\nNujum al'amal w al'alamNujum al'amal...🔍 Lib
+	anon 2025 6 nov 2026 109 min Drama Folkets Bio Arabiska Svenska En episk k
+	ärlekshistoria om Nino och Yasmina i ett Beirut märkt av tiden. Födda på s
+	amma dag verkar Nino och Yasmina vara ämnade för varandra. Under tre decen
+	nier av passion\, hjärtesorg och hopp sätts deras starka band på prov. Men
+	 när världen runt dem riskerar att falla samman måste de bestämma om de vå
+	gar bygga ett liv tillsammans i Libanon eller lämna det land de älskar. En
+	 saga där kärlek och humor blir den sista formen av motståndskraft.\n\nMed
+	verkande: Mounia Akl\, Hasan Akil\, Julia Kassar\, Camille Salameh\, Tino 
+	Karam\, och Nadyn Chalhoub. Originaltitel Land Produktionsår Premiär Längd
+	 Genre Distributör Språk Textning Nujum al'amal w al'alamNujum al'amal...🔍
+	 Libanon 2025 6 nov 2026 109 min Drama Folkets Bio Arabiska Svenska
+URL:https://fyrisbiografen.se/en-sorglig-och-vacker-varld
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT109M
+END:VEVENT
+BEGIN:VEVENT
+UID:f21a21bcc77935d30935c720dfa14ec0@fyrisbio-calendar
+SUMMARY:Sjung för mig Arja!
+DTSTAMP:20261202T093528Z
+DTSTART:20261210T120000Z
+DESCRIPTION:Kort tid kvar\n\nVälkommen på smygpremiär av Sjung för mig Arja
+	! den 12 november kl. 16:00! Vi är glada och stolta över att gästas av ing
+	en mindre än Arja Saijonmaa själv\, som samtalar med moderatorn Gro Hansen
+	 efter filmen. Sjung för mig Arja! är ett nära porträtt av den legendarisk
+	a sångerskan och människorättskämpen Arja Saijonmaa. Hon berättar personli
+	gt om sin livslånga vänskap med den grekiske kompositören och frihetskämpe
+	n Mikis Theodorakis\, och hur denna format hennes konstnärskap och politis
+	ka kamp. Med sången som vapen blev Arja en kompromisslös röst för fred och
+	 demokrati och i filmen får vi genom privata hemmavideor och unika arkivbi
+	lder följa hennes väg från barndomens Finland till de stora internationell
+	a scenerna. Sverigepremiär 13 november. Smygpremiären av Sjung för mig\, A
+	rja! den 12 november 16:00 följs av ett samtal med Arja Saijonmaa. Moderat
+	or: Gro Hansen.\n\nMedverkande: Arja Saijonmaa\, och Mikos Theodorakis. Or
+	iginaltitel Land Produktionsår Premiär Längd Genre Distributör Språk Textn
+	ing Laula minulle Arja! Finland\, Sverige 2026 13 nov 2026 95 min Dokument
+	är Lucky Dogs Finska Svenska
+URL:https://fyrisbiografen.se/sjung-for-mig-arja
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT95M
+END:VEVENT
+BEGIN:VEVENT
+UID:3b695e6d334f585ef3e845333b1273d1@fyrisbio-calendar
+SUMMARY:De Gaulle: Frihetens röst
+DTSTAMP:20261202T093528Z
+DTSTART:20261210T131000Z
+DESCRIPTION:La Bataille De Gaulle : J'écris ton nomLa Bataille De...🔍 Frank
+	rike 2026 30 okt 2026 157 min Historiskt drama Franska Svenska Vi följer g
+	eneral de Gaulle från Frankrikes kollaps 1940 till befrielsen av Paris 194
+	4. Medan han kämpar för att ena Frankrike och säkra stöd från de allierade
+	 rasar kriget både på slagfältet och i den franska motståndsrörelsen som s
+	ätter sina liv på spel i kampen mot ockupationsmakten. Samtidigt följer vi
+	 de unga motståndskämparna Fernand och Livia\, vars kärlek växer mitt unde
+	r det brinnande kriget. De Gaulles stormiga relation med Winston Churchill
+	 och resten av den allierade ledningen leder också till politiska maktkamp
+	er och sammandrabbningar. DE GAULLE: FRIHETENS RÖST är en storslagen histo
+	risk berättelse om motstånd\, kärlek\, politisk makt och kampen för Frankr
+	ikes frihet. Detta är den andra av två filmer om Charles de Gaulle\, den f
+	örsta\, DE GAULLE: MOTSTÅNDETS PRIS hade premiär på Fyrisbiografen den 14 
+	augusti.\n\nMedverkande: Simon Abkarian\, Simon Russell Beale\, Janis Aher
+	n\, och Amy Alexander. Originaltitel Land Produktionsår Premiär Längd Genr
+	e Språk Textning La Bataille De Gaulle : J'écris ton nomLa Bataille De...🔍
+	 Frankrike 2026 30 okt 2026 157 min Historiskt drama Franska Svenska
+URL:https://fyrisbiografen.se/de-gaulle--frihetens-rost
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT157M
+END:VEVENT
+BEGIN:VEVENT
+UID:da01f08182e98a340acda3c2380eeeb7@fyrisbio-calendar
+SUMMARY:Chopin - en sonat i Paris
+DTSTAMP:20261202T093528Z
+DTSTART:20261210T141000Z
+DESCRIPTION:Polen\, Frankrike\, SpanienPolen\, Frankrike...🔍 2025 27 nov 20
+	26 113 min Drama Från 11 år Maywin Media Franska Svenska Paris\, 1835. Fry
+	deryk Chopin är 25 år och Europas mest omtalade pianist och tonsättare. Ti
+	llsammans med bästa vännen Franz Liszt erövrar han de parisiska salongerna
+	\, uppträder inför kungligheter och blir sin tids stora musikidol. Men med
+	an berömmelsen växer får Chopin veta att han lider av tuberkulos. När han 
+	inser att hans dagar är räknade väljer han inte att dra sig undan\, utan a
+	tt älska\, festa\, komponera nya mästerverk och leva intensivare än någons
+	in. Ett storslaget kostymdrama om geniet bakom några av musikhistoriens me
+	st älskade verk. Originaltitel Land Produktionsår Premiär Längd Genre Ålde
+	rsgräns Distributör Språk Textning Chopin\, Chopin! Polen\, Frankrike\, Sp
+	anienPolen\, Frankrike...🔍 2025 27 nov 2026 113 min Drama Från 11 år Maywi
+	n Media Franska Svenska
+URL:https://fyrisbiografen.se/chopin-en-sonat-i-paris
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT113M
+END:VEVENT
+BEGIN:VEVENT
+UID:bc75495446015a974e52f67bf18352a7@fyrisbio-calendar
+SUMMARY:Wild Horse Nine
+DTSTAMP:20261202T093528Z
+DTSTART:20261210T162000Z
+DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
+	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
+	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
+	 (spelade av Sam Rockwell och John Malkovich) på ett farligt uppdrag från 
+	Santiago till Påsköarna.\n\nMedverkande: Sam Rockwell\, John Malkovich\, P
+	arker Posey\, Steve Buscemi\, och Tom Waits. Land Produktionsår Premiär Lä
+	ngd Genre Distributör Språk Textning USA 2026 20 nov 2026 118 min Drama\, 
+	thriller\, komedi Walt Disney Engelska Svenska
+URL:https://fyrisbiografen.se/wild-horse-nine
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT118M
+END:VEVENT
+BEGIN:VEVENT
+UID:853ca0049c19230622aee809ddcf6f22@fyrisbio-calendar
+SUMMARY:Sense and Sensibility
+DTSTAMP:20261202T093528Z
+DTSTART:20261210T163000Z
+DESCRIPTION:Från Focus Features och Working Title kommer en oemotståndlig n
+	y tolkning av Jane Austens ikoniska Sense and Sensibility. En charmig\, kv
+	ick och djupt relaterbar berättelse om kärlek och systerskap\, med Daisy E
+	dgar-Jones och Esmé Creed-Miles i huvudrollerna.\n\nMedverkande: Daisy Edg
+	ar-Jones\, Esmé Creed-Miles\, Bodhi Rae Breathnach\, George MacKay\, Caitr
+	íona Balfe\, och Herbert Nordrum. Land Produktionsår Premiär Längd Genre S
+	pråk Textning Storbritannien 2026 30 okt 2026 131 min Drama Engelska Svens
+	ka
+URL:https://fyrisbiografen.se/sense-and-sensibility
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT131M
+END:VEVENT
+BEGIN:VEVENT
+UID:452a1aaa81851b09fa0318eaaaad1de3@fyrisbio-calendar
+SUMMARY:You Can See Everything
+DTSTAMP:20261202T093528Z
+DTSTART:20261210T185000Z
+DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
+	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
+	eam för att dokumentera varje steg hon tar. Det som börjar som ett intimt 
+	porträtt av en gåtfull dömd bedragare blir en omtumlande treårig färd ner 
+	i avgrunden. De gränstänjande regissörerna Nathan Fielder och Lance Oppenh
+	eim har gjort en av årets mest omtalade filmer\, YOU CAN SEE EVERYTHING. -
+	-- Fler visningar tillkommer! --- Land Produktionsår Premiär Längd Genre S
+	pråk Textning USA 2026 21 nov 2026 174 min Dokumentär Engelska Svenska
+URL:https://fyrisbiografen.se/you-can-see-everything-
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT174M
+END:VEVENT
+BEGIN:VEVENT
+UID:71975c07a7ce2ac9bfee9c705e3b2972@fyrisbio-calendar
+SUMMARY:A Talent for Murder
+DTSTAMP:20261202T093528Z
+DTSTART:20261210T191000Z
+DESCRIPTION:Den unge författaragenten Edward (Alden Ehrenreich) sänds till 
+	de schweiziska alperna av sitt förlag i New York. Uppdraget är att övertal
+	a den tillbakadragna\, kedjerökande och vasstungade deckardrottningen Patr
+	icia Highsmith (Helen Mirren) att skriva en sista del i sin berömda bokser
+	ie om Tom Ripley. Det som börjar som ett enkelt affärsförslag utvecklas sn
+	abbt till en farlig katt-och-råtta-lek. Highsmith avvisar erbjudandet\, om
+	 inte Edward bevisar vad han går för genom att komma på det perfekta morde
+	t. A Talent For Murder är en stilfull\, intrikat thriller av Anton Corbijn
+	 (Control\, A Most Wanted Man).\n\nMedverkande: Helen Mirren\, Alden Ehren
+	reich\, och Olivia Cooke . Land Produktionsår Premiär Längd Genre Distribu
+	tör Språk Textning USA 2026 13 nov 2026 106 min Thriller Scanbox Engelska 
+	Svenska
+URL:https://fyrisbiografen.se/a-talent-for-murder
+LOCATION:Fyrisbiografen\, Salong 2
+DURATION:PT106M
+END:VEVENT
+BEGIN:VEVENT
 UID:63d52dd6bb3691ce106ea22eb502a5ca@fyrisbio-calendar
 SUMMARY:Vindens sång
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093528Z
 DTSTART:20261211T164000Z
 DESCRIPTION:Premiär\n\nKurdiska\, finska\, svenska\, turkiskaKurdiska\, fin
 	ska...🔍 Svenska Rojin är en djupt engagerad läkare men hennes hängivna arb
@@ -593,7 +1429,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e2199b4e2e3de683d4f9d1f4c1663e13@fyrisbio-calendar
 SUMMARY:Dante & miljonerna
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093528Z
 DTSTART:20261212T120000Z
 DESCRIPTION:Premiär\n\nÄr vänskap viktigare än 10 miljoner? För Helge är or
 	dning och reda allt. Han jobbar på bank\, klär sig i kostym och drömmer om
@@ -620,7 +1456,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d79ce82a60a19a11ae625483619ee996@fyrisbio-calendar
 SUMMARY:Edward Scissorhands
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093528Z
 DTSTART:20261213T184500Z
 DESCRIPTION:Klassiker\n\nTim Burtons emosaga Edward Scissorhands är kanske 
 	inte den mest konventionella julfilmen\, men i ramhandlingen och det oförg
@@ -645,7 +1481,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5e9d871da32ff4d553fe6af6f3a99221@fyrisbio-calendar
 SUMMARY:How to Divorce During the War
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093528Z
 DTSTART:20261218T164000Z
 DESCRIPTION:Premiär\n\nMarija och Vytas lever ett bekvämt medelklassliv i V
 	ilnius tillsammans med sin 13-åriga dotter. Vytas är en välkänd filmskapar
@@ -677,7 +1513,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:af10907f35a375502d9db60acc584340@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093528Z
 DTSTART:20261218T185000Z
 DESCRIPTION:Premiär\n\nNacho Lavilla...🔍 Spanska Svenska Den hyllade regiss
 	ören Rodrigo Sorogoyen återvänder med ett intensivt och känsloladdat famil
@@ -700,7 +1536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:03484aceead94af03cf2350044e04aaa@fyrisbio-calendar
 SUMMARY:Unga kvinnor
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093528Z
 DTSTART:20261219T164500Z
 DESCRIPTION:Klassiker\n\nTa en välbehövlig paus från julgranspåklädning och
 	 paketlackande och sjunk ner i biostolen en stund! Lördagen före jul visar
@@ -724,9 +1560,111 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT115M
 END:VEVENT
 BEGIN:VEVENT
+UID:70b40f577074484a5c8fa90d85e29cb9@fyrisbio-calendar
+SUMMARY:Uppsala Kortfilmfestival - Publikfavoriter 2026
+DTSTAMP:20261202T093528Z
+DTSTART:20261221T164500Z
+DESCRIPTION:Kortfilmsdagen!\n\nAfghanistan\, Storbritannien\, Nederländerna
+	\, Spanien\, Kanada\, USA\, Schweiz\, Frankrike\, RwandaAfghanistan...🔍 20
+	25 97 min Kortfilm Från 15 år Varmt välkomna när Uppsala Kortfilmfestival 
+	och Fyrisbiografen firar Kortfilmsdagen 2026! Kortfilmsfestivalen visar i 
+	år ett unikt program med publikfavoriter som tidigare inte har visats till
+	sammans\, nämligen de hetaste bubblarna i omröstningen om Publikens pris i
+	 den internationella tävlingssektionen 2026. Biljettpris 90 kr. A warm wel
+	come to our celebration of Short Film Day 2026! Uppsala Kortfilmfestival s
+	creens all new Audience Favourites in a unique selection not screened toge
+	ther before. These are close runner-ups in the audience polls in the Inter
+	national Competition 2026 and hot contenders for the Audience Award 2026. 
+	Ticket price 90 SEK. - Program - FORGOTTEN SPACEMAN Elham Ehsas / Afghanis
+	tan\, United Kingdom / 16:00 min 1988 skickade Afghanistan sin första och 
+	hittills enda astronaut ut i rymden. Från omloppsbanan ringde han sin mamm
+	a\, vilket gjorde pashto till det fjärde språk som talats utanför jorden. 
+	Hans historia blev en symbol för hopp i en tid då landet kollapsade och mi
+	ljontals afghaner tvingades i exil. --- In 1988\, Afghanistan sent its fir
+	st and only astronaut\, Abdul Ahad Momand\, into space. From orbit\, he ca
+	lled his mother\, making Pashto the fourth language ever spoken beyond ear
+	th. His story became a moment of hope as the country collapsed and million
+	s of Afghans were pushed into exile. DREAMS FOR A BETTER PAST Albert Kuhn 
+	/ Netherlands\, Spain / 20:41 min Ett fotografi\, makt som ärvs i tystnad\
+	, och ideologiska strider som ekar genom generationer. När vi söker bland 
+	fragment från det förflutna finns det saker vi väljer att inte se. Hur ärv
+	er vi det som vi inte kan förstå\, och det som tvingar oss att upprepa sam
+	ma handlingar? --- A photograph\, a quiet legacy of power\, and ideologica
+	l battles that echo through generations. When searching through fragments 
+	of the past\, there are things we choose not to see. How do we inherit wha
+	t we cannot grasp\, forcing us to repeat the same gestures over and over a
+	gain? WE WERE THE SCENERY Christopher Radcliff / Canada\, United States / 
+	14:59 min Berättelsen om Hoa Thi Le och Hue Nguyen Che som 1975\, efter at
+	t ha flytt Vietnamkriget med båt och anlänt till Filippinerna\, användes s
+	om statister vid inspelningen av Apocalypse Now. --- The story of Hoa Thi 
+	Le and Hue Nguyen Che\, who\, in 1975\, after fleeing the Vietnam War by b
+	oat and docking in the Philippines\, were utilised as background extras in
+	 the filming of Apocalypse Now. TAXI MOTO Gaël Kamilindi / Switzerland\, F
+	rance\, Rwanda 2026 / 20:00 min Ett fotografi\, makt som ärvs i tystnad\, 
+	och ideologiska strider som ekar genom generationer. När vi söker bland fr
+	agment från det förflutna finns det saker vi väljer att inte se. Hur ärver
+	 vi det som vi inte kan förstå\, och det som tvingar oss att upprepa samma
+	 handlingar? --- Prevented from making his film\, a director reinvents its
+	 images elsewhere\, with another actor. As they search for each other\, ci
+	nema becomes an act of love and intimate poetic resistance. HOW TO CATCH A
+	 BUTTERFLY Kiriko Mechanicus / Netherlands / 26:06 min 2021 mördade Robert
+	 Aaron Long sex asiatiska kvinnor som arbetade på massagesalonger för att 
+	tränga undan sina sexuella begär. Genom brevväxling med gärningsmannen för
+	söker den nederländsk-japanska filmskaparen Kiriko Mechanicus förstå vad m
+	orden har med hans sexualitet att göra. --- In 2021\, Robert Aaron Long ki
+	lled six Asian women in massage parlors as a way to suppress his uncontrol
+	lable sexual desire. Dutch-Japanese filmmaker Kiriko Mechanicus writes let
+	ters to the murderer to find out what his killings have to do with his sex
+	ual life. Total längd: 97 minuter Land Produktionsår Längd Genre Åldersgrä
+	ns Afghanistan\, Storbritannien\, Nederländerna\, Spanien\, Kanada\, USA\,
+	 Schweiz\, Frankrike\, RwandaAfghanistan...🔍 2025 97 min Kortfilm Från 15 
+	år
+URL:https://fyrisbiografen.se/uppsala-kortfilmfestival-publikfavoriter-2026
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT97M
+END:VEVENT
+BEGIN:VEVENT
+UID:a309ea4d3938dc9cc6cfac9e9cad67b3@fyrisbio-calendar
+SUMMARY:Färskt vatten till blommorna
+DTSTAMP:20261202T093528Z
+DTSTART:20261225T160000Z
+DESCRIPTION:Premiär\n\nViolette är kyrkogårdsvaktmästare i en liten stad i 
+	Bourgogne. Hennes fridfulla tillvaro skakas om när en poliskommissaries an
+	komst avslöjar länge begravda hemligheter. Violette tvingas att konfronter
+	as med sitt förflutna\, samtidigt som hon kanske får chans till en nytändn
+	ing för livet och kärleken. Baserad på den bästsäljande boken av Valérie P
+	errin\, och regisserad av Jean-Pierre Jeunet (Amelie från Montmartre\, De 
+	förlorade barnens stad).\n\nMedverkande: Matthias Schoenaerts\, Leîla Bekh
+	ti\, och Dominique Pinon. Originaltitel Land Produktionsår Premiär Längd G
+	enre Distributör Språk Textning Violette Frankrike 2026 25 dec 2026 0 min 
+	Drama Scanbox Franska Svenska
+URL:https://fyrisbiografen.se/farskt-vatten-till-blommorna
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:30ce7e759f96773d4454a8b7d1159bb5@fyrisbio-calendar
+SUMMARY:Fatherland
+DTSTAMP:20261202T093528Z
+DTSTART:20261225T185000Z
+DESCRIPTION:Premiär\n\n1949. Kalla kriget har brutit ut. Exilförfattaren oc
+	h nobelpristagaren Thomas Mann och hans dotter Erika återvänder till det d
+	elade Tyskland för att ta emot ett pris. Under sin resa genom ett land i s
+	pillror tvingas de konfrontera obehagliga sanningar om sig själva och om d
+	eras fädernesland. Oscarvinnaren Pawel Pawlikowskis (Ida\, Cold War) Fathe
+	rland med Sandra Hüller (Fritt fall\, The Zone of Interest) i huvudrollen 
+	vann priset för Bästa regi i vid Cannes filmfestival i våras.\n\nMedverkan
+	de: Sandra Hüller\, Hanns Zischler\, och August Diehl. Originaltitel Land 
+	Produktionsår Premiär Längd Genre Distributör Språk Textning Fatherland Po
+	len\, Tyskland 2025 25 dec 2026 82 min Drama NonStop Tyska Svenska
+URL:https://fyrisbiografen.se/fatherland
+LOCATION:Fyrisbiografen\, Salong 1
+DURATION:PT82M
+END:VEVENT
+BEGIN:VEVENT
 UID:27275a1a600c62baea5c6d0b398c3128@fyrisbio-calendar
 SUMMARY:Werwulf
-DTSTAMP:20261201T075844Z
+DTSTAMP:20261202T093528Z
 DTSTART:20270102T191500Z
 DESCRIPTION:Smygpremiär\n\nUpplev Robert Eggers råaste och mest hemsökande 
 	upplevelse hittills. Focus Features presenterar WERWULF - en fasansfull hi
