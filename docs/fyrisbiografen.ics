@@ -6,10 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:Fyrisbiografen
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:6f001d61bcc3746ffacbfd91cab43648@fyrisbio-calendar
+UID:034ab859af9762c35f6a802d98e3ad16@fyrisbio-calendar
 SUMMARY:Lilla Amélie eller tecknet för regn
-DTSTAMP:20261205T233133Z
-DTSTART:20261205T120000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261206T120000Z
 DESCRIPTION:Sista visningen\n\nAmélie et la métaphysique des tubesAmélie et
 	 la...🔍 Frankrike 2025 13 nov 2026 77 min Animerad familjefilm Från 7 år F
 	rån ca 7 år Njutafilms Claire La Combe...🔍 Svenska (dubbat) Svenska Amélie
@@ -38,10 +38,10 @@ LOCATION:Fyrisbiografen\, Salong 2
 DURATION:PT77M
 END:VEVENT
 BEGIN:VEVENT
-UID:869cab1ae09c45547f8cce47ebe5a0a4@fyrisbio-calendar
+UID:f568791e6a4740365d67066222c258c8@fyrisbio-calendar
 SUMMARY:Jakten på Jultomten
-DTSTAMP:20261205T233133Z
-DTSTART:20261205T121000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261206T121000Z
 DESCRIPTION:Williams föräldrar jobbar jämt och har inte riktigt tid för sit
 	t barn. Istället ger de honom allt han pekar på. När William inte kan komm
 	a på någonting att önska sig i julklapp så önskar han sig självaste jultom
@@ -59,10 +59,10 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT35M
 END:VEVENT
 BEGIN:VEVENT
-UID:f031bb97e9f3b6c7657bba948077233f@fyrisbio-calendar
+UID:0a63898a805cdf66624721fa77387aa6@fyrisbio-calendar
 SUMMARY:Fanny och Alexander
-DTSTAMP:20261205T233133Z
-DTSTART:20261205T131500Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261206T131500Z
 DESCRIPTION:Klassiker / English subtitles\n\nVarmt välkommen att ladda upp 
 	inför julen med julfilmernas julfilm – Ingmar Bergmans älskade och odödlig
 	a mästerverk Fanny och Alexander! Filmen visas med engelsk text. Fanny och
@@ -97,10 +97,10 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT188M
 END:VEVENT
 BEGIN:VEVENT
-UID:98f19539e44736c0c4971aec7991ed0e@fyrisbio-calendar
+UID:65b90227bf8b3423fbd011a4427f5419@fyrisbio-calendar
 SUMMARY:Wildwood
-DTSTAMP:20261205T233133Z
-DTSTART:20261205T134500Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261206T134500Z
 DESCRIPTION:Hur långt skulle du gå för dem du älskar? Wildwood från animati
 	onsstudion Laika (Coraline) är ett storslaget äventyr om kärlek\, uppoffri
 	ngar och den magi som visar sig när vi vågar blicka bortom det välbekanta.
@@ -129,10 +129,10 @@ LOCATION:Fyrisbiografen\, Salong 2
 DURATION:PT130M
 END:VEVENT
 BEGIN:VEVENT
-UID:0e2592daf2551a5e016e6b939479842e@fyrisbio-calendar
+UID:45c6a72f0686f51575f42c83cd4e5fc2@fyrisbio-calendar
 SUMMARY:The Christophers
-DTSTAMP:20261205T233133Z
-DTSTART:20261205T163000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261206T163000Z
 DESCRIPTION:Stickbio\n\nLaurie tar jobb som assistent till den världsberömd
 	a konstnären Julian Sklar\, som var en stjärna inom Londons popkonst på 60
 	- och 70-talet. Vad Julian inte vet är att Laurie är ditskickad av hans tv
@@ -147,10 +147,10 @@ LOCATION:Fyrisbiografen\, Salong 2
 DURATION:PT100M
 END:VEVENT
 BEGIN:VEVENT
-UID:3c02df1aa621f54c018dc5e73f71b84b@fyrisbio-calendar
+UID:ec94b8c4559d4222d2509db6ee6c0a4a@fyrisbio-calendar
 SUMMARY:Arne Goes to Space
-DTSTAMP:20261205T233133Z
-DTSTART:20261205T170000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261206T170000Z
 DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
 	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
 	tomjording kraschlandar bakom vedboden vänds tillvaron upp och ned - Stefa
@@ -170,10 +170,10 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT100M
 END:VEVENT
 BEGIN:VEVENT
-UID:e901d91491f59d8c8e46c780f0e83bf8@fyrisbio-calendar
+UID:b6cc8bb7c96252baeed15e5ba887347d@fyrisbio-calendar
 SUMMARY:De Gaulle: Frihetens röst
-DTSTAMP:20261205T233133Z
-DTSTART:20261205T184000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261206T184000Z
 DESCRIPTION:La Bataille De Gaulle : J'écris ton nomLa Bataille De...🔍 Frank
 	rike 2026 30 okt 2026 157 min Historiskt drama Franska Svenska Vi följer g
 	eneral de Gaulle från Frankrikes kollaps 1940 till befrielsen av Paris 194
@@ -196,10 +196,10 @@ LOCATION:Fyrisbiografen\, Salong 2
 DURATION:PT157M
 END:VEVENT
 BEGIN:VEVENT
-UID:9d06ee8191bde0ea2134131da5d08e39@fyrisbio-calendar
+UID:b316cbf6691fa52ba12e56806b7a3b59@fyrisbio-calendar
 SUMMARY:Paper Tiger
-DTSTAMP:20261205T233133Z
-DTSTART:20261205T191000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261206T191000Z
 DESCRIPTION:I 1980-talets New York försöker ingenjören Irwin och hans fru H
 	ester (Miles Teller och Scarlett Johansson) klara vardagen med tonårssöner
 	na Scott och Ben trots skral ekonomi. När Irwins bror\, den före detta pol
@@ -218,10 +218,10 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT115M
 END:VEVENT
 BEGIN:VEVENT
-UID:20c819799265195296f8f823a281b00d@fyrisbio-calendar
+UID:20086282d3454415ed2e2d64b6bf2695@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261205T233133Z
-DTSTART:20261206T163000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261207T163000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
 	I stället för att bli förkrossad blir Andrev exalterad över de möjligheter
@@ -249,10 +249,10 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT108M
 END:VEVENT
 BEGIN:VEVENT
-UID:ed0334a6ddc4cc9071c07e32db30aafe@fyrisbio-calendar
+UID:6bba9955f459f2c386fc102ddf640b6a@fyrisbio-calendar
 SUMMARY:The Christophers
-DTSTAMP:20261205T233133Z
-DTSTART:20261206T164500Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261207T164500Z
 DESCRIPTION:Laurie tar jobb som assistent till den världsberömda konstnären
 	 Julian Sklar\, som var en stjärna inom Londons popkonst på 60- och 70-tal
 	et. Vad Julian inte vet är att Laurie är ditskickad av hans två giriga vux
@@ -267,10 +267,10 @@ LOCATION:Fyrisbiografen\, Salong 2
 DURATION:PT100M
 END:VEVENT
 BEGIN:VEVENT
-UID:354080cf4bf1281ca3a53d31059ca7af@fyrisbio-calendar
+UID:86b6579853bff0f8e52878242cf3177c@fyrisbio-calendar
 SUMMARY:Wild Horse Nine
-DTSTAMP:20261205T233133Z
-DTSTART:20261206T185000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261207T185000Z
 DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
 	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
 	spelar sig under chilenska militärkuppen 1973\, och följer två CIA-agenter
@@ -284,10 +284,10 @@ LOCATION:Fyrisbiografen\, Salong 1
 DURATION:PT118M
 END:VEVENT
 BEGIN:VEVENT
-UID:9a4f7ab3ebb7b1493dea26873f26627e@fyrisbio-calendar
+UID:d83aa748c846e86a446c31f94c5aa9c8@fyrisbio-calendar
 SUMMARY:Arkipelag
-DTSTAMP:20261205T233133Z
-DTSTART:20261206T190000Z
+DTSTAMP:20261206T042855Z
+DTSTART:20261207T190000Z
 DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
 	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
 	r tre pappor som följer med sina döttrar på en skolresa till helvetet. Str
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7c283a1c84daa8f55ab2aa1b2dc04fec@fyrisbio-calendar
 SUMMARY:Sjung för mig Arja!
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261208T142000Z
 DESCRIPTION:Kort tid kvar\n\nVälkommen på smygpremiär av Sjung för mig Arja
 	! den 12 november kl. 16:00! Vi är glada och stolta över att gästas av ing
@@ -330,7 +330,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3fea57eb72270c285e63e157992802b1@fyrisbio-calendar
 SUMMARY:Arne Goes to Space
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261208T143000Z
 DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
 	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
@@ -353,7 +353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6a39256753c641c73d0003f98c7c844f@fyrisbio-calendar
 SUMMARY:Det finns inga bra karlar
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261208T163000Z
 DESCRIPTION:Naru är en 30 år gammal kamerakvinna i Kabul strax före taliban
 	ernas offensiv 2021. Hon lever separerad från sin otrogne make men vågar i
@@ -376,7 +376,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8a0f5919febe2e053435ff347eb898cc@fyrisbio-calendar
 SUMMARY:Nightborn
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261208T164500Z
 DESCRIPTION:Ny finsk film\n\nSaga (Seidi Haarla) och Jon (Rupert Grint) har
 	 länge drömt om barn. När de flyttar till ett hus mitt i den finska skogen
@@ -412,7 +412,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:305be2ba0093bd65d9233988ec082db7@fyrisbio-calendar
 SUMMARY:Woman and Child
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261208T184000Z
 DESCRIPTION:Kort tid kvar\n\nEva Dottelonde...🔍 Persiska Svenska Mahnaz\, e
 	n 40-årig sjuksköterska och änka\, balanserar vardagslivets utmaningar til
@@ -434,7 +434,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:83d7122977258659ed12cd1a8578463c@fyrisbio-calendar
 SUMMARY:Paper Tiger
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261208T185000Z
 DESCRIPTION:I 1980-talets New York försöker ingenjören Irwin och hans fru H
 	ester (Miles Teller och Scarlett Johansson) klara vardagen med tonårssöner
@@ -456,7 +456,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ab722efd49373c8acb62b7098469fcea@fyrisbio-calendar
 SUMMARY:Paper Tiger
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261209T120000Z
 DESCRIPTION:I 1980-talets New York försöker ingenjören Irwin och hans fru H
 	ester (Miles Teller och Scarlett Johansson) klara vardagen med tonårssöner
@@ -478,7 +478,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d486ff3bf17c2b172d49c5d5b27c221a@fyrisbio-calendar
 SUMMARY:Det finns inga bra karlar
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261209T121000Z
 DESCRIPTION:Naru är en 30 år gammal kamerakvinna i Kabul strax före taliban
 	ernas offensiv 2021. Hon lever separerad från sin otrogne make men vågar i
@@ -501,7 +501,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6a78c2f77d6158d3c6e4f74d72ab0006@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261209T142000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
@@ -532,7 +532,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:43f3531f996b3061783d0b011dd95bff@fyrisbio-calendar
 SUMMARY:Kärlek över Tanger
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261209T143000Z
 DESCRIPTION:Kort tid kvar\n\nEn sensuell och hjärtevärmande feelgood\, som 
 	slår fast att ålderdom är allt annat än att säga adjö till bångstyrighet\,
@@ -554,7 +554,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2afde786bfd9c2ec888a25ba66dd3062@fyrisbio-calendar
 SUMMARY:The Christophers
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261209T164000Z
 DESCRIPTION:Laurie tar jobb som assistent till den världsberömda konstnären
 	 Julian Sklar\, som var en stjärna inom Londons popkonst på 60- och 70-tal
@@ -572,7 +572,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:186d0e88659e54a6a961443d203f0e05@fyrisbio-calendar
 SUMMARY:Chopin - en sonat i Paris
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261209T165000Z
 DESCRIPTION:Polen\, Frankrike\, SpanienPolen\, Frankrike...🔍 2025 27 nov 20
 	26 113 min Drama Från 11 år Maywin Media Franska Svenska Paris\, 1835. Fry
@@ -594,7 +594,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b0bba561ce75dbe16c09b5636803c222@fyrisbio-calendar
 SUMMARY:You Can See Everything
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261209T185000Z
 DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
 	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
@@ -611,7 +611,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:22410d71b27ff7516d14bf43c46bcb78@fyrisbio-calendar
 SUMMARY:En sorglig och vacker värld
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261209T191000Z
 DESCRIPTION:Sista visningen\n\nNujum al'amal w al'alamNujum al'amal...🔍 Lib
 	anon 2025 6 nov 2026 109 min Drama Folkets Bio Arabiska Svenska En episk k
@@ -632,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f21a21bcc77935d30935c720dfa14ec0@fyrisbio-calendar
 SUMMARY:Sjung för mig Arja!
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261210T120000Z
 DESCRIPTION:Kort tid kvar\n\nVälkommen på smygpremiär av Sjung för mig Arja
 	! den 12 november kl. 16:00! Vi är glada och stolta över att gästas av ing
@@ -657,7 +657,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3b695e6d334f585ef3e845333b1273d1@fyrisbio-calendar
 SUMMARY:De Gaulle: Frihetens röst
-DTSTAMP:20261205T233133Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261210T131000Z
 DESCRIPTION:La Bataille De Gaulle : J'écris ton nomLa Bataille De...🔍 Frank
 	rike 2026 30 okt 2026 157 min Historiskt drama Franska Svenska Vi följer g
@@ -683,7 +683,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:da01f08182e98a340acda3c2380eeeb7@fyrisbio-calendar
 SUMMARY:Chopin - en sonat i Paris
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261210T141000Z
 DESCRIPTION:Polen\, Frankrike\, SpanienPolen\, Frankrike...🔍 2025 27 nov 20
 	26 113 min Drama Från 11 år Maywin Media Franska Svenska Paris\, 1835. Fry
@@ -705,7 +705,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc75495446015a974e52f67bf18352a7@fyrisbio-calendar
 SUMMARY:Wild Horse Nine
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261210T162000Z
 DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
 	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
@@ -722,7 +722,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:853ca0049c19230622aee809ddcf6f22@fyrisbio-calendar
 SUMMARY:Sense and Sensibility
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261210T163000Z
 DESCRIPTION:Från Focus Features och Working Title kommer en oemotståndlig n
 	y tolkning av Jane Austens ikoniska Sense and Sensibility. En charmig\, kv
@@ -739,7 +739,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:452a1aaa81851b09fa0318eaaaad1de3@fyrisbio-calendar
 SUMMARY:You Can See Everything
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261210T185000Z
 DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
 	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
@@ -756,7 +756,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:71975c07a7ce2ac9bfee9c705e3b2972@fyrisbio-calendar
 SUMMARY:A Talent for Murder
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261210T191000Z
 DESCRIPTION:Den unge författaragenten Edward (Alden Ehrenreich) sänds till 
 	de schweiziska alperna av sitt förlag i New York. Uppdraget är att övertal
@@ -777,7 +777,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cf842abaaf6587a3fa3a884bce58359a@fyrisbio-calendar
 SUMMARY:Wicker
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261211T163000Z
 DESCRIPTION:Fyrispremiär\n\nOlivia Colman (The Favourite\, The Father) spel
 	ar fiskarkvinnan som bor i en by vid havet och som en dag tröttnar på till
@@ -801,7 +801,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:63d52dd6bb3691ce106ea22eb502a5ca@fyrisbio-calendar
 SUMMARY:Vindens sång
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261211T164000Z
 DESCRIPTION:Premiär\n\nKurdiska\, finska\, svenska\, turkiskaKurdiska\, fin
 	ska...🔍 Svenska Rojin är en djupt engagerad läkare men hennes hängivna arb
@@ -824,7 +824,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e2199b4e2e3de683d4f9d1f4c1663e13@fyrisbio-calendar
 SUMMARY:Dante & miljonerna
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261212T120000Z
 DESCRIPTION:Premiär\n\nÄr vänskap viktigare än 10 miljoner? För Helge är or
 	dning och reda allt. Han jobbar på bank\, klär sig i kostym och drömmer om
@@ -851,7 +851,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d79ce82a60a19a11ae625483619ee996@fyrisbio-calendar
 SUMMARY:Edward Scissorhands
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261213T184500Z
 DESCRIPTION:Klassiker\n\nTim Burtons emosaga Edward Scissorhands är kanske 
 	inte den mest konventionella julfilmen\, men i ramhandlingen och det oförg
@@ -876,7 +876,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5e9d871da32ff4d553fe6af6f3a99221@fyrisbio-calendar
 SUMMARY:How to Divorce During the War
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261218T164000Z
 DESCRIPTION:Premiär\n\nMarija och Vytas lever ett bekvämt medelklassliv i V
 	ilnius tillsammans med sin 13-åriga dotter. Medan Vytas\, en välkänd films
@@ -904,7 +904,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:af10907f35a375502d9db60acc584340@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261218T185000Z
 DESCRIPTION:Premiär\n\nNacho Lavilla...🔍 Spanska Svenska Den hyllade regiss
 	ören Rodrigo Sorogoyen återvänder med ett intensivt och känsloladdat famil
@@ -927,7 +927,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:03484aceead94af03cf2350044e04aaa@fyrisbio-calendar
 SUMMARY:Unga kvinnor
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261219T164500Z
 DESCRIPTION:Klassiker\n\nTa en välbehövlig paus från julgranspåklädning och
 	 paketlackande och sjunk ner i biostolen en stund! Lördagen före jul visar
@@ -953,7 +953,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:70b40f577074484a5c8fa90d85e29cb9@fyrisbio-calendar
 SUMMARY:Uppsala Kortfilmfestival - Publikfavoriter 2026
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261221T164500Z
 DESCRIPTION:Kortfilmsdagen!\n\nAfghanistan\, Storbritannien\, Nederländerna
 	\, Spanien\, Kanada\, USA\, Schweiz\, Frankrike\, RwandaAfghanistan...🔍 20
@@ -1022,7 +1022,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a309ea4d3938dc9cc6cfac9e9cad67b3@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261225T160000Z
 DESCRIPTION:Premiär\n\nViolette är kyrkogårdsvaktmästare i en liten stad i 
 	Bourgogne. Hennes fridfulla tillvaro skakas om när en poliskommissaries an
@@ -1041,7 +1041,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:30ce7e759f96773d4454a8b7d1159bb5@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261225T185000Z
 DESCRIPTION:Premiär\n\n1949. Kalla kriget har brutit ut. Exilförfattaren oc
 	h nobelpristagaren Thomas Mann och hans dotter Erika återvänder till det d
@@ -1060,7 +1060,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:51a46e36934a23868ab1fc18d189cfd8@fyrisbio-calendar
 SUMMARY:Körkarlen
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20261230T163000Z
 DESCRIPTION:Klassiker\n\nSvenska och engelska mellantexter...🔍 För femte år
 	et i rad firar vi traditionsenligt in nyåret med att visa Victor Sjöströms
@@ -1107,7 +1107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:27275a1a600c62baea5c6d0b398c3128@fyrisbio-calendar
 SUMMARY:Werwulf
-DTSTAMP:20261205T233134Z
+DTSTAMP:20261206T042855Z
 DTSTART:20270102T191500Z
 DESCRIPTION:Smygpremiär\n\nUpplev Robert Eggers råaste och mest hemsökande 
 	upplevelse hittills. Focus Features presenterar WERWULF - en fasansfull hi
