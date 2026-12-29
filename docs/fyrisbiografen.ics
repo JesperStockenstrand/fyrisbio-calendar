@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:a353577584fe77df7de3f207d53e0250@fyrisbio-calendar
 SUMMARY:Jakten på Jultomten
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261229T120000Z
 DESCRIPTION:Jullovsbio\n\nWilliams föräldrar jobbar jämt och har inte rikti
 	gt tid för sitt barn. Istället ger de honom allt han pekar på. När William
@@ -29,7 +29,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aec987f09246a9877ee5f308fd039274@fyrisbio-calendar
 SUMMARY:Trollvinter i Mumindalen
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261229T121000Z
 DESCRIPTION:Jullovsbio\n\nDet är vinter i Mumindalen\, men Mumintrollet vil
 	l inte gå i ide\, han vill undersöka vintern. Snart upptäcker han att märk
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6b329b3c220df3b64169ebe1bd5678a2@fyrisbio-calendar
 SUMMARY:The Sound of Music (Sing-along)
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261229T132000Z
 DESCRIPTION:Sing-along!\n\nSe den förtjusande och tidlösa filmklassikern Th
 	e Sound of Music och sjung med för full hals i några av världens mest älsk
@@ -80,7 +80,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:311944d2ed919922f120ce9d6e622439@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261229T140000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
@@ -111,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f2721de29ffb7dab321b74b85ed89df9@fyrisbio-calendar
 SUMMARY:Det finns inga bra karlar
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261229T162000Z
 DESCRIPTION:Sista visningen\n\nNaru är en 30 år gammal kamerakvinna i Kabul
 	 strax före talibanernas offensiv 2021. Hon lever separerad från sin otrog
@@ -135,7 +135,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ca2af0daf54ceff2634b1be7758dc957@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261229T165000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -154,7 +154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:277cc2c8061d45040898fea6a45e191e@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261229T184000Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -177,7 +177,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a4b443bd7a0d077b4b6c0831449c4e4d@fyrisbio-calendar
 SUMMARY:Wild Horse Nine
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261229T185000Z
 DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
 	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
@@ -194,7 +194,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:36ae62cff0bc391849db209124f882aa@fyrisbio-calendar
 SUMMARY:Sagoland
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261230T121000Z
 DESCRIPTION:Jullovsbio\n\nFantasifullt och filosofiskt för de minsta med de
 	 tre filmerna Månulvarna\, Roboten och Valen och Sigrid och Natten. Filmer
@@ -211,7 +211,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:752ed490854ee1a9a39b12ec60cb6390@fyrisbio-calendar
 SUMMARY:Wallace & Gromit - The Wrong Trousers & A Grand Day Out
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261230T122000Z
 DESCRIPTION:Jullovsbio\n\nWallace & Gromit - The wrong trousers & A grand d
 	ay outWallace &...🔍 Storbritannien 1989 18 dec 2026 52 min Animerad familj
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:08e2354514b72419361e0ee4659f3c4d@fyrisbio-calendar
 SUMMARY:Kärlek över Tanger
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261230T131000Z
 DESCRIPTION:Kort tid kvar\n\nEn sensuell och hjärtevärmande feelgood\, som 
 	slår fast att ålderdom är allt annat än att säga adjö till bångstyrighet\,
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bb44659bb1aa251c283b5e11f85603ff@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261230T134000Z
 DESCRIPTION:Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. 
 	Hennes fridfulla tillvaro skakas om när en poliskommissaries ankomst avslö
@@ -280,7 +280,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a4987f0874ac0794f29223fd111ee6a2@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261230T154000Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -303,7 +303,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:51a46e36934a23868ab1fc18d189cfd8@fyrisbio-calendar
 SUMMARY:Körkarlen
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261230T163000Z
 DESCRIPTION:Klassiker\n\nSvenska och engelska mellantexter...🔍 För femte år
 	et i rad firar vi traditionsenligt in nyåret med att visa Victor Sjöströms
@@ -350,7 +350,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:811fbd5cd32aae172cc3d1c61b33e60a@fyrisbio-calendar
 SUMMARY:How to Divorce During the War
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261230T183000Z
 DESCRIPTION:Marija och Vytas lever ett bekvämt medelklassliv i Vilnius till
 	sammans med sin 13-åriga dotter. Medan Vytas\, en välkänd filmskapare i ko
@@ -377,7 +377,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0c48e70bcecb97053594957961f9fc52@fyrisbio-calendar
 SUMMARY:Arkipelag
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20261230T185000Z
 DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
 	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
@@ -396,7 +396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:491aa7c298e6347c302908cd091640e4@fyrisbio-calendar
 SUMMARY:Wildwood
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270101T150000Z
 DESCRIPTION:Jullovsbio\n\nHur långt skulle du gå för dem du älskar? Wildwoo
 	d från animationsstudion Laika (Coraline) är ett storslaget äventyr om kär
@@ -428,7 +428,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:00ffa1ecfe0fa2567dab94490a87ba20@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270101T151000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -447,7 +447,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:196b987a1cd3c77f745f0c7244e92b25@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270101T171000Z
 DESCRIPTION:Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. 
 	Hennes fridfulla tillvaro skakas om när en poliskommissaries ankomst avslö
@@ -466,7 +466,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29560de974a8ea8da0e6028439f14e6b@fyrisbio-calendar
 SUMMARY:Arne Goes to Space
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270101T174000Z
 DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
 	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
@@ -489,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cac1a5fd4fb217c7f539b16753dbf57c@fyrisbio-calendar
 SUMMARY:Dante & miljonerna
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270102T120000Z
 DESCRIPTION:Jullovsbio\n\nÄr vänskap viktigare än 10 miljoner? För Helge är
 	 ordning och reda allt. Han jobbar på bank\, klär sig i kostym och drömmer
@@ -516,7 +516,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:caa9ae84455792c4cde7048f8d26e9b4@fyrisbio-calendar
 SUMMARY:Sunny Dancer
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270102T121000Z
 DESCRIPTION:Jullovsbio\n\nFrån ca. 13 år Smorgasbord Engelska Svenska Som o
 	m det inte var svårt nog att ta sig igenom en cancerbehandling anmäler 17-
@@ -539,7 +539,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:091f0da935a6c9284ca6a29c7297598e@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270102T135000Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -562,7 +562,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:de32dc9a46e13f42aed705db765ee25a@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270102T143000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
@@ -593,7 +593,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:190ca979f226de6d53d71303ad5809b2@fyrisbio-calendar
 SUMMARY:Wild Horse Nine
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270102T164000Z
 DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
 	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
@@ -610,7 +610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0fe32e36897fa875c38fb96815e8dcc5@fyrisbio-calendar
 SUMMARY:The Christophers
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270102T165000Z
 DESCRIPTION:Näst sista visningen\n\nLaurie tar jobb som assistent till den 
 	världsberömda konstnären Julian Sklar\, som var en stjärna inom Londons po
@@ -628,7 +628,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fa5202ad291625fd03f77373ae42ea61@fyrisbio-calendar
 SUMMARY:Arkipelag
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270102T190000Z
 DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
 	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
@@ -647,7 +647,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:27275a1a600c62baea5c6d0b398c3128@fyrisbio-calendar
 SUMMARY:Werwulf
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270102T191500Z
 DESCRIPTION:Smygpremiär\n\nUpplev Robert Eggers råaste och mest hemsökande 
 	upplevelse hittills. Focus Features presenterar WERWULF - en fasansfull hi
@@ -669,7 +669,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ab9a71fba5192fb3ed550b955a5c3078@fyrisbio-calendar
 SUMMARY:Away
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270103T121000Z
 DESCRIPTION:Jullovsbio\n\nFrån regissören bakom den älskade Oscarsvinnaren 
 	Flow - Katten som slutade vara rädd för vatten – Gints Zilbalodis hyllade 
@@ -693,7 +693,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:448dc8e9280430155e7e0450ed12511b@fyrisbio-calendar
 SUMMARY:Pelle Svanslös
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270103T123000Z
 DESCRIPTION:Familjeklassiker\n\nÄlskad och finurligt animerad långfilm från
 	 1981! I denna klassiska film om Pelle Svanslös får vi följa med den svans
@@ -714,7 +714,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:99d6d41530bbd179d8411d2a2c15261e@fyrisbio-calendar
 SUMMARY:Chopin - en sonat i Paris
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270103T135000Z
 DESCRIPTION:Kort tid kvar\n\nPolen\, Frankrike\, SpanienPolen\, Frankrike..
 	.🔍 2025 27 nov 2026 113 min Drama Från 11 år Maywin Media Franska Svenska 
@@ -736,7 +736,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bf1a78fd54621432a370e32775e14701@fyrisbio-calendar
 SUMMARY:Kärlek över Tanger
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270103T142000Z
 DESCRIPTION:Sista visningen\n\nEn sensuell och hjärtevärmande feelgood\, so
 	m slår fast att ålderdom är allt annat än att säga adjö till bångstyrighet
@@ -758,7 +758,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:db953d0c337093f067bdaea770f94e1c@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270103T161500Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -781,7 +781,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:787cd9df5e321445cf221ee0dd6ffe5b@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270103T165000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -800,7 +800,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:041e2e3df59d6491523869df342375cf@fyrisbio-calendar
 SUMMARY:You Can See Everything
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270103T185000Z
 DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
 	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
@@ -817,7 +817,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dd66ef2dfb1f2253ff6229b24501ab80@fyrisbio-calendar
 SUMMARY:How to Divorce During the War
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270103T190000Z
 DESCRIPTION:Kort tid kvar\n\nMarija och Vytas lever ett bekvämt medelklassl
 	iv i Vilnius tillsammans med sin 13-åriga dotter. Medan Vytas\, en välkänd
@@ -845,7 +845,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:92f5c861df9639bfd4a9104961f9ec7b@fyrisbio-calendar
 SUMMARY:Dante & miljonerna
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270104T134500Z
 DESCRIPTION:Filmosofi för barn!\n\nÄr vänskap viktigare än 10 miljoner? För
 	 Helge är ordning och reda allt. Han jobbar på bank\, klär sig i kostym oc
@@ -872,7 +872,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6022f9d1af39fab8bd0c713a36a39db1@fyrisbio-calendar
 SUMMARY:Jakten på Jultomten
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270104T140000Z
 DESCRIPTION:Jullovsbio\n\nWilliams föräldrar jobbar jämt och har inte rikti
 	gt tid för sitt barn. Istället ger de honom allt han pekar på. När William
@@ -893,7 +893,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:efb5235bb42bea3269af558ecc798209@fyrisbio-calendar
 SUMMARY:De Gaulle: Frihetens röst
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270104T151000Z
 DESCRIPTION:Sista visningen\n\nLa Bataille De Gaulle : J'écris ton nomLa Ba
 	taille De...🔍 Frankrike 2026 30 okt 2026 157 min Historiskt drama Franska 
@@ -920,7 +920,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9aa5a8a955349402af42f6133147d95e@fyrisbio-calendar
 SUMMARY:Sense and Sensibility
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270104T161500Z
 DESCRIPTION:Kort tid kvar\n\nFrån Focus Features och Working Title kommer e
 	n oemotståndlig ny tolkning av Jane Austens ikoniska Sense and Sensibility
@@ -937,7 +937,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0d0c1eeaa3d3e06bd63ce032552d38dc@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270104T183000Z
 DESCRIPTION:Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. 
 	Hennes fridfulla tillvaro skakas om när en poliskommissaries ankomst avslö
@@ -956,7 +956,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aa3b2e8191283f5a08f4427725b06205@fyrisbio-calendar
 SUMMARY:Wild Horse Nine
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270104T190000Z
 DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
 	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
@@ -973,7 +973,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:113b02a2a5cf278e2da8795e6ce3cf45@fyrisbio-calendar
 SUMMARY:Wallace & Gromit - The Wrong Trousers & A Grand Day Out
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270105T120000Z
 DESCRIPTION:Jullovsbio\n\nWallace & Gromit - The wrong trousers & A grand d
 	ay outWallace &...🔍 Storbritannien 1989 18 dec 2026 52 min Animerad familj
@@ -1001,7 +1001,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4ee354a3dedc3bdebc4d67406c7834d0@fyrisbio-calendar
 SUMMARY:Sunny Dancer
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270105T121000Z
 DESCRIPTION:Jullovsbio\n\nFrån ca. 13 år Smorgasbord Engelska Svenska Som o
 	m det inte var svårt nog att ta sig igenom en cancerbehandling anmäler 17-
@@ -1024,7 +1024,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7bcbdd2e8f609465e319dd7eceaacfd9@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270105T133000Z
 DESCRIPTION:Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. 
 	Hennes fridfulla tillvaro skakas om när en poliskommissaries ankomst avslö
@@ -1043,7 +1043,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3fec2c720f2f63e378fde114481a6faa@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270105T142000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
@@ -1074,7 +1074,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c4b4c6be8a8985cb6bdf49a1cf889b7b@fyrisbio-calendar
 SUMMARY:Casablanca
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270105T163000Z
 DESCRIPTION:Klassiker\n\nKlassikernas klassiker från 1942\, med Humphrey Bo
 	gart och Ingrid Bergman i huvudrollerna. Filmen utspelar sig 1942\, under 
@@ -1095,7 +1095,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f8460559a0cc74fdd61e73abc7106887@fyrisbio-calendar
 SUMMARY:Vindens sång
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270105T164000Z
 DESCRIPTION:Kort tid kvar\n\nKurdiska\, finska\, svenska\, turkiskaKurdiska
 	\, finska...🔍 Svenska Rojin är en djupt engagerad läkare men hennes hängiv
@@ -1118,7 +1118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:de7997cb1229b5271df03015a294e37e@fyrisbio-calendar
 SUMMARY:Arkipelag
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270105T185000Z
 DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
 	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
@@ -1137,7 +1137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7ff3d254fd05137b8a1a5704d7321b4f@fyrisbio-calendar
 SUMMARY:The Christophers
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270105T191000Z
 DESCRIPTION:Sista visningen\n\nLaurie tar jobb som assistent till den värld
 	sberömda konstnären Julian Sklar\, som var en stjärna inom Londons popkons
@@ -1155,7 +1155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c05e8d9219e6faa44cef5aec538baa1d@fyrisbio-calendar
 SUMMARY:Sagoland
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270106T120000Z
 DESCRIPTION:Jullovsbio\n\nFantasifullt och filosofiskt för de minsta med de
 	 tre filmerna Månulvarna\, Roboten och Valen och Sigrid och Natten. Filmer
@@ -1172,7 +1172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e461093bbf2963bd7f99a7d1e63e60bc@fyrisbio-calendar
 SUMMARY:Trollvinter i Mumindalen
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270106T121000Z
 DESCRIPTION:Jullovsbio\n\nDet är vinter i Mumindalen\, men Mumintrollet vil
 	l inte gå i ide\, han vill undersöka vintern. Snart upptäcker han att märk
@@ -1196,7 +1196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eae876c2ca86e85f5c153ab7be3eeb15@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261229T011952Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270106T130000Z
 DESCRIPTION:Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. 
 	Hennes fridfulla tillvaro skakas om när en poliskommissaries ankomst avslö
@@ -1215,7 +1215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0b3c2a1243f1798737480e7a6d87aca3@fyrisbio-calendar
 SUMMARY:Svensk kortfilm c/o Folkets Bio HT 2026
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270106T140000Z
 DESCRIPTION:Kortfilmsmaraton med fri entré!\n\nVarmt välkommen till Fyrisbi
 	ografens traditionsenliga trettonhelgsvisning av höstens svenska kortfilme
@@ -1273,7 +1273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cf3ab0ed996d0bcb452859a53453b04e@fyrisbio-calendar
 SUMMARY:Chopin - en sonat i Paris
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270106T155000Z
 DESCRIPTION:Kort tid kvar\n\nPolen\, Frankrike\, SpanienPolen\, Frankrike..
 	.🔍 2025 27 nov 2026 113 min Drama Från 11 år Maywin Media Franska Svenska 
@@ -1295,7 +1295,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:10608283f162d1b41a867dc1379e52ab@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270106T163000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -1314,7 +1314,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:84598dbaaf59fb9bea3aa4eda745e84e@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270106T182000Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -1337,7 +1337,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e26b5d4a8d39cc95fd3a4ff5f2d982fa@fyrisbio-calendar
 SUMMARY:You Can See Everything
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270106T183000Z
 DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
 	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
@@ -1354,7 +1354,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3d7484ff85d43b0354dbd6a721526a21@fyrisbio-calendar
 SUMMARY:Wildwood
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270107T120000Z
 DESCRIPTION:Jullovsbio\n\nHur långt skulle du gå för dem du älskar? Wildwoo
 	d från animationsstudion Laika (Coraline) är ett storslaget äventyr om kär
@@ -1386,7 +1386,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6a31fd51d6023d36466cede74232bbc9@fyrisbio-calendar
 SUMMARY:Dante & miljonerna
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270107T121000Z
 DESCRIPTION:Jullovsbio\n\nÄr vänskap viktigare än 10 miljoner? För Helge är
 	 ordning och reda allt. Han jobbar på bank\, klär sig i kostym och drömmer
@@ -1413,7 +1413,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:211da49179c621af35bdc1a698dae8a8@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270107T140000Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -1436,7 +1436,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4d17f7261371fa3dfbff81be94797fde@fyrisbio-calendar
 SUMMARY:Arne Goes to Space
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270107T144000Z
 DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
 	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
@@ -1459,7 +1459,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:91f6ba904fb28ace1b7bde97aa1ca416@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270107T164500Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
@@ -1490,7 +1490,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a491d9ca128a02ed74df4c98d349d768@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270107T170000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -1509,7 +1509,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f6e1676dd94de9f0eef4cbb046ca3e31@fyrisbio-calendar
 SUMMARY:Wild Horse Nine
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270107T190000Z
 DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
 	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
@@ -1526,7 +1526,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:36b4a257027a1c140a9769e96bd626ae@fyrisbio-calendar
 SUMMARY:How to Divorce During the War
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270107T191000Z
 DESCRIPTION:Kort tid kvar\n\nMarija och Vytas lever ett bekvämt medelklassl
 	iv i Vilnius tillsammans med sin 13-åriga dotter. Medan Vytas\, en välkänd
@@ -1554,7 +1554,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c4b5dfd0a0ecf7efc322b53aa62e367c@fyrisbio-calendar
 SUMMARY:Wallace & Gromit - The Wrong Trousers & A Grand Day Out
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270108T120000Z
 DESCRIPTION:Jullovsbio\n\nWallace & Gromit - The wrong trousers & A grand d
 	ay outWallace &...🔍 Storbritannien 1989 18 dec 2026 52 min Animerad familj
@@ -1582,7 +1582,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4b33616e66de0460e7373c066007a034@fyrisbio-calendar
 SUMMARY:Away
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270108T121000Z
 DESCRIPTION:Jullovsbio\n\nFrån regissören bakom den älskade Oscarsvinnaren 
 	Flow - Katten som slutade vara rädd för vatten – Gints Zilbalodis hyllade 
@@ -1606,7 +1606,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d1ec0a97d4aaf298f1872f25a941b4e8@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270108T133000Z
 DESCRIPTION:Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. 
 	Hennes fridfulla tillvaro skakas om när en poliskommissaries ankomst avslö
@@ -1625,7 +1625,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:89b50ff275a367bd69d7bea6f46dcb6f@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270108T135000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
@@ -1656,7 +1656,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3eecd2dca29560874136c75f3356777c@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270108T161500Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -1675,7 +1675,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a5dbd68a8b5d6ee12763d91656698803@fyrisbio-calendar
 SUMMARY:Lapplandskriget
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270108T163000Z
 DESCRIPTION:Premiär\n\nFinland\, 1944. Andra världskriget går mot sitt slut
 	 och de unga finska soldaterna Heikki och Pauli tar sina första steg mot v
@@ -1699,7 +1699,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:070331e1defed25ca048d7e88928bb6c@fyrisbio-calendar
 SUMMARY:Ljuva framtid
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270108T181000Z
 DESCRIPTION:Premiär\n\nFrankrike\, Tyskland\, Belgien\, JapanFrankrike\, Ty
 	skland...🔍 2026 8 jan 2027 196 min Drama Barntillåten TriArt Renan Artukma
@@ -1726,7 +1726,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:beaed2c308c9c6cd1370012361615a34@fyrisbio-calendar
 SUMMARY:Werwulf
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270108T191500Z
 DESCRIPTION:Premiär\n\nUpplev Robert Eggers råaste och mest hemsökande uppl
 	evelse hittills. Focus Features presenterar WERWULF - en fasansfull histor
@@ -1748,7 +1748,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:737316fcdc9d8abf98806c8a93198aed@fyrisbio-calendar
 SUMMARY:Dante & miljonerna
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270109T120000Z
 DESCRIPTION:Jullovsbio\n\nÄr vänskap viktigare än 10 miljoner? För Helge är
 	 ordning och reda allt. Han jobbar på bank\, klär sig i kostym och drömmer
@@ -1775,7 +1775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2a6a16416e99d775f9c20436036e560d@fyrisbio-calendar
 SUMMARY:Sagoland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270109T121000Z
 DESCRIPTION:Jullovsbio\n\nFantasifullt och filosofiskt för de minsta med de
 	 tre filmerna Månulvarna\, Roboten och Valen och Sigrid och Natten. Filmer
@@ -1792,7 +1792,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:78a0d9a511e8f49ef17fb02660d19b08@fyrisbio-calendar
 SUMMARY:How to Divorce During the War
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270109T131000Z
 DESCRIPTION:Näst sista visningen\n\nMarija och Vytas lever ett bekvämt mede
 	lklassliv i Vilnius tillsammans med sin 13-åriga dotter. Medan Vytas\, en 
@@ -1820,7 +1820,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8e74232828fe8a82ba3bdce45223d0b0@fyrisbio-calendar
 SUMMARY:Arne Goes to Space
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270109T140000Z
 DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
 	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
@@ -1843,7 +1843,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:98f2748f86eb45a79329f9c2631d50c6@fyrisbio-calendar
 SUMMARY:Ljuva framtid
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270109T153000Z
 DESCRIPTION:Frankrike\, Tyskland\, Belgien\, JapanFrankrike\, Tyskland...🔍 
 	2026 8 jan 2027 196 min Drama Barntillåten TriArt Renan Artukmaç...🔍 Frans
@@ -1870,7 +1870,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c15b1e1311f4c8150d382eedcb3599ec@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270109T163000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -1889,7 +1889,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1d46633e46a6de28822105d96718c87c@fyrisbio-calendar
 SUMMARY:Wild Horse Nine
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270109T183000Z
 DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
 	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
@@ -1906,7 +1906,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:55070ae8f329ed5c252798f5e57198db@fyrisbio-calendar
 SUMMARY:Arkipelag
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270109T191500Z
 DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
 	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
@@ -1925,7 +1925,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:468ea27e758e7ee30f6c2b15d59a4769@fyrisbio-calendar
 SUMMARY:Wallace & Gromit - The Wrong Trousers & A Grand Day Out
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270110T120000Z
 DESCRIPTION:Jullovsbio\n\nWallace & Gromit - The wrong trousers & A grand d
 	ay outWallace &...🔍 Storbritannien 1989 18 dec 2026 52 min Animerad familj
@@ -1953,7 +1953,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a61571f3950e23c47f220eb04f9281b1@fyrisbio-calendar
 SUMMARY:Trollvinter i Mumindalen
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270110T121000Z
 DESCRIPTION:Jullovsbio\n\nDet är vinter i Mumindalen\, men Mumintrollet vil
 	l inte gå i ide\, han vill undersöka vintern. Snart upptäcker han att märk
@@ -1977,7 +1977,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:73db2aa8663ad175e1f4dbd41239e7e5@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270110T133000Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -2000,7 +2000,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:49a40ccbcf5b409e5344a7d2c3aa9690@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270110T141000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -2019,7 +2019,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:053102701887f1e6423abdf0c447b445@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270110T161000Z
 DESCRIPTION:Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. 
 	Hennes fridfulla tillvaro skakas om när en poliskommissaries ankomst avslö
@@ -2038,7 +2038,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0ad034fd899dd46ff1106a0480836d26@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270110T162000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
@@ -2069,7 +2069,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3a5892d352313f284a0aa52b9b1a77dd@fyrisbio-calendar
 SUMMARY:Lapplandskriget
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270110T184500Z
 DESCRIPTION:Finland\, 1944. Andra världskriget går mot sitt slut och de ung
 	a finska soldaterna Heikki och Pauli tar sina första steg mot vuxenvärlden
@@ -2093,7 +2093,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f2595d4b1eaa6d34a582f403ab722557@fyrisbio-calendar
 SUMMARY:Werwulf
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270110T190000Z
 DESCRIPTION:Upplev Robert Eggers råaste och mest hemsökande upplevelse hitt
 	ills. Focus Features presenterar WERWULF - en fasansfull historia om hängi
@@ -2115,7 +2115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc19720c1ad31212a58cd56153acb64f@fyrisbio-calendar
 SUMMARY:Wildwood
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270111T140000Z
 DESCRIPTION:Jullovsbio\n\nHur långt skulle du gå för dem du älskar? Wildwoo
 	d från animationsstudion Laika (Coraline) är ett storslaget äventyr om kär
@@ -2147,7 +2147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6be8c25956a1e1eb262911e2b5160558@fyrisbio-calendar
 SUMMARY:Sunny Dancer
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270111T141500Z
 DESCRIPTION:Jullovsbio\n\nFrån ca. 13 år Smorgasbord Engelska Svenska Som o
 	m det inte var svårt nog att ta sig igenom en cancerbehandling anmäler 17-
@@ -2170,7 +2170,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:50b9fa0f5cf757aeaecf4105bb6f7f9a@fyrisbio-calendar
 SUMMARY:Vindens sång
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270111T163000Z
 DESCRIPTION:Sista visningen\n\nKurdiska\, finska\, svenska\, turkiskaKurdis
 	ka\, finska...🔍 Svenska Rojin är en djupt engagerad läkare men hennes häng
@@ -2193,7 +2193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d99f2110bbdc267525f5e6edc64cb9d9@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270111T164000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -2212,7 +2212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:17ab41c1d125a415ec8a134c15041f37@fyrisbio-calendar
 SUMMARY:Wild Horse Nine
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270111T184000Z
 DESCRIPTION:Dramakomedi skriven och regisserad av Martin McDonagh (The Bans
 	hees of Inisherin\, Three Billboards Outside Ebbing\, Missouri). Filmen ut
@@ -2229,7 +2229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8e0ba1104c513a052487193d6f132db7@fyrisbio-calendar
 SUMMARY:How to Divorce During the War
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270111T190000Z
 DESCRIPTION:Sista visningen\n\nMarija och Vytas lever ett bekvämt medelklas
 	sliv i Vilnius tillsammans med sin 13-åriga dotter. Medan Vytas\, en välkä
@@ -2257,7 +2257,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cc8d56a3bd8d10151b41a5f766b45002@fyrisbio-calendar
 SUMMARY:Dante & miljonerna
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270112T120000Z
 DESCRIPTION:Jullovsbio\n\nÄr vänskap viktigare än 10 miljoner? För Helge är
 	 ordning och reda allt. Han jobbar på bank\, klär sig i kostym och drömmer
@@ -2284,7 +2284,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:89af97753c4f2bdac4273058d44a50c3@fyrisbio-calendar
 SUMMARY:Away
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270112T121000Z
 DESCRIPTION:Jullovsbio\n\nFrån regissören bakom den älskade Oscarsvinnaren 
 	Flow - Katten som slutade vara rädd för vatten – Gints Zilbalodis hyllade 
@@ -2308,7 +2308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7dcea1df76d34814ce71a3eea2f4d86d@fyrisbio-calendar
 SUMMARY:Lapplandskriget
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270112T134500Z
 DESCRIPTION:Finland\, 1944. Andra världskriget går mot sitt slut och de ung
 	a finska soldaterna Heikki och Pauli tar sina första steg mot vuxenvärlden
@@ -2332,7 +2332,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:de34226e21e8f13ee4b665a1476b9797@fyrisbio-calendar
 SUMMARY:Arkipelag
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270112T140000Z
 DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
 	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
@@ -2351,7 +2351,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f26f2f0b96cb6ce3f7a57c4174cf9a42@fyrisbio-calendar
 SUMMARY:Färskt vatten till blommorna
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270112T162000Z
 DESCRIPTION:Violette är kyrkogårdsvaktmästare i en liten stad i Bourgogne. 
 	Hennes fridfulla tillvaro skakas om när en poliskommissaries ankomst avslö
@@ -2370,7 +2370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5db47d52accd63833ecf6d3b5226a484@fyrisbio-calendar
 SUMMARY:Chopin - en sonat i Paris
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270112T163000Z
 DESCRIPTION:Näst sista visningen\n\nPolen\, Frankrike\, SpanienPolen\, Fran
 	krike...🔍 2025 27 nov 2026 113 min Drama Från 11 år Maywin Media Franska S
@@ -2392,7 +2392,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:af9b86aa3b7a708fbb8cd7dc88797d77@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270112T185000Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -2415,7 +2415,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:df9d9abe3c21ab8626e03c942562af61@fyrisbio-calendar
 SUMMARY:Werwulf
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270112T191500Z
 DESCRIPTION:Upplev Robert Eggers råaste och mest hemsökande upplevelse hitt
 	ills. Focus Features presenterar WERWULF - en fasansfull historia om hängi
@@ -2437,7 +2437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:774c07b6d9371c0c3049055d2ad7f2e0@fyrisbio-calendar
 SUMMARY:Arne Goes to Space
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140515Z
 DTSTART:20270113T114500Z
 DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
 	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
@@ -2460,7 +2460,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d6755cfcbabd59120866e4657eff1581@fyrisbio-calendar
 SUMMARY:Ljuva framtid
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270113T122000Z
 DESCRIPTION:Frankrike\, Tyskland\, Belgien\, JapanFrankrike\, Tyskland...🔍 
 	2026 8 jan 2027 196 min Drama Barntillåten TriArt Renan Artukmaç...🔍 Frans
@@ -2487,7 +2487,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:491d5f07e62f94ce7fe5513005b0db21@fyrisbio-calendar
 SUMMARY:Sense and Sensibility
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270113T140000Z
 DESCRIPTION:Sista visningen\n\nFrån Focus Features och Working Title kommer
 	 en oemotståndlig ny tolkning av Jane Austens ikoniska Sense and Sensibili
@@ -2504,7 +2504,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0d2c80baefcc01d6feada3eef0966162@fyrisbio-calendar
 SUMMARY:Den älskade
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270113T161000Z
 DESCRIPTION:Nacho Lavilla...🔍 Spanska Svenska Den hyllade regissören Rodrig
 	o Sorogoyen återvänder med ett intensivt och känsloladdat familjedrama med
@@ -2527,7 +2527,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:591a096d4ee68511c1196fa466a8491d@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270113T164500Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -2546,7 +2546,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5846d3d462d2be38c2af39beba5904c8@fyrisbio-calendar
 SUMMARY:You Can See Everything
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270113T184000Z
 DESCRIPTION:Trettiofyra dagar innan hon ska in i fängelse bjuder den skanda
 	lomsusade Silicon Valley-grundaren Elizabeth Holmes in ett skeptiskt filmt
@@ -2563,7 +2563,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f9d9454688492ca9ab32b7b304ee1749@fyrisbio-calendar
 SUMMARY:Arkipelag
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270113T190000Z
 DESCRIPTION:Laddat drama möter mörk humor när Alex Schulman regidebuterar m
 	ed Arkipelag\, där Gustaf Skarsgård\, Fares Fares och Linus Wahlgren spela
@@ -2582,7 +2582,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1d7837e3a83caa18ee6a2e2f69499507@fyrisbio-calendar
 SUMMARY:Jävla karlar
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270114T115000Z
 DESCRIPTION:Julen 1983. Efter ännu ett våldsamt gräl avslöjar sjuårige Andr
 	evs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. 
@@ -2613,7 +2613,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:64f1c750fb977369f245210e90a30067@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270114T121000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -2632,7 +2632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:42115ee65edad03bcf26b96eb5161fec@fyrisbio-calendar
 SUMMARY:Chopin - en sonat i Paris
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270114T141000Z
 DESCRIPTION:Sista visningen\n\nPolen\, Frankrike\, SpanienPolen\, Frankrike
 	...🔍 2025 27 nov 2026 113 min Drama Från 11 år Maywin Media Franska Svensk
@@ -2654,7 +2654,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ed7fce55513233767b42ce72b18c9bf9@fyrisbio-calendar
 SUMMARY:Arne Goes to Space
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270114T142000Z
 DESCRIPTION:Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fylle
 	r dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en u
@@ -2677,7 +2677,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5a6d0649ecd2dcbf982a087793a41b93@fyrisbio-calendar
 SUMMARY:Fatherland
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270114T163000Z
 DESCRIPTION:1949. Kalla kriget har brutit ut. Exilförfattaren och nobelpris
 	tagaren Thomas Mann och hans dotter Erika återvänder till det delade Tyskl
@@ -2696,7 +2696,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:41eceffe5c3c4e43095eed9f122f9cf0@fyrisbio-calendar
 SUMMARY:Lapplandskriget
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270114T164000Z
 DESCRIPTION:Finland\, 1944. Andra världskriget går mot sitt slut och de ung
 	a finska soldaterna Heikki och Pauli tar sina första steg mot vuxenvärlden
@@ -2720,7 +2720,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:65f013afa179bc5566f53cad80ac6ab4@fyrisbio-calendar
 SUMMARY:Ljuva framtid
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270114T182000Z
 DESCRIPTION:Frankrike\, Tyskland\, Belgien\, JapanFrankrike\, Tyskland...🔍 
 	2026 8 jan 2027 196 min Drama Barntillåten TriArt Renan Artukmaç...🔍 Frans
@@ -2747,7 +2747,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8015bb39bf067cb6a4f19f1ac198d600@fyrisbio-calendar
 SUMMARY:Werwulf
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270114T192000Z
 DESCRIPTION:Upplev Robert Eggers råaste och mest hemsökande upplevelse hitt
 	ills. Focus Features presenterar WERWULF - en fasansfull historia om hängi
@@ -2769,7 +2769,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:342db957eb1b28153cc3e9ff09bb02b2@fyrisbio-calendar
 SUMMARY:The Debut
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270115T163000Z
 DESCRIPTION:Premiär\n\nThe Debut är Jesse Eisenbergs hyllade dramakomedi me
 	d Julianne Moore och Paul Giamatti. Julianne Moores rollprestation generer
@@ -2789,7 +2789,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b96b4277fc08d19faf54d70785e17272@fyrisbio-calendar
 SUMMARY:The Arctic Circle of Lust
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270115T164500Z
 DESCRIPTION:Premiär\n\nLängst upp i de finska skogarna möter vi potatisbönd
 	erna Petri och Anu. De älskar varandra och trots de händelser som ärrat li
@@ -2811,7 +2811,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:35997da03e64e4a87d899e91ae84e175@fyrisbio-calendar
 SUMMARY:Minotaur
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270115T185000Z
 DESCRIPTION:Premiär\n\nFrankrike\, Tyskland\, LettlandFrankrike\, Tyskland.
 	..🔍 2025 15 jan 2027 135 min Drama NonStop Ryska Svenska Ryssland\, 2022. 
@@ -2833,7 +2833,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f449a44d8a745939f0849443dfea2876@fyrisbio-calendar
 SUMMARY:De blev våra mödrar
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270127T144500Z
 DESCRIPTION:Förintelsens minnesdag. Fri entré!\n\nJulianna "Juci" Löwi och 
 	Marta Rothstein överlevde Auschwitz och Bergen-Belsen. Efter befrielsen ko
@@ -2852,7 +2852,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2117febcd60f9d92db190a8a24fc7041@fyrisbio-calendar
 SUMMARY:Bruka utan att förbruka - vad gör vi med skogen?
-DTSTAMP:20261229T011953Z
+DTSTAMP:20261229T140516Z
 DTSTART:20270204T170000Z
 DESCRIPTION:Visning med panelsamtal i samarbete med Naturskyddsföreningen\n
 	\nVälkommen till en visning av naturfotografen och dokumentärfilmaren Gert
